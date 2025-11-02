@@ -1,0 +1,171 @@
+Package index
+=============
+
+Metric Ratings
+--------------
+
+Functions for grabbing metric ratings from various sources
+
+`[cbd_torvik_ratings()](https://cbbdata.aweatherman.com/reference/cbd_torvik_ratings.html)`
+
+Year-End T-Rank Ratings
+
+`[cbd_torvik_ratings_archive()](https://cbbdata.aweatherman.com/reference/cbd_torvik_ratings_archive.html)`
+
+Day-to-day T-Rank Ratings
+
+`[cbd_torvik_team_factors()](https://cbbdata.aweatherman.com/reference/cbd_torvik_team_factors.html)`
+
+Four Factor Team Splits
+
+`[cbd_kenpom_ratings()](https://cbbdata.aweatherman.com/reference/cbd_kenpom_ratings.html)`
+
+Year-End KenPom Ratings
+
+`[cbd_kenpom_ratings_archive()](https://cbbdata.aweatherman.com/reference/cbd_kenpom_ratings_archive.html)`
+
+Day-to-day KenPom Ratings
+
+`[cbd_bpi_ratings()](https://cbbdata.aweatherman.com/reference/cbd_bpi_ratings.html)`
+
+BPI Ratings and ESPN Projections
+
+`[cbd_all_metrics()](https://cbbdata.aweatherman.com/reference/cbd_all_metrics.html)`
+
+Get T-Rank, WAB, KP, BPI, SOR/SOS, and NET in one tibble
+
+`[cbd_net_archive()](https://cbbdata.aweatherman.com/reference/cbd_net_archive.html)`
+
+Daily NET Rankings
+
+`[cbd_ap_rankings()](https://cbbdata.aweatherman.com/reference/cbd_ap_rankings.html)`
+
+AP Poll History
+
+Player Data
+-----------
+
+Functions for grabbing player-level data
+
+`[cbd_torvik_player_game()](https://cbbdata.aweatherman.com/reference/cbd_torvik_player_game.html)`
+
+Barttorvik Player Game Logs
+
+`[cbd_torvik_player_season()](https://cbbdata.aweatherman.com/reference/cbd_torvik_player_season.html)`
+
+Barttorvik Player Season Averages
+
+`[cbd_torvik_player_split()](https://cbbdata.aweatherman.com/reference/cbd_torvik_player_split.html)`
+
+Barttorvik Player Stat Splits
+
+Team + Conference Data
+----------------------
+
+Functions for grabbing team- and conference-level data
+
+`[cbd_torvik_team_split()](https://cbbdata.aweatherman.com/reference/cbd_torvik_team_split.html)`
+
+Barttorvik Team Stat Splits
+
+`[cbd_torvik_team_history()](https://cbbdata.aweatherman.com/reference/cbd_torvik_team_history.html)`
+
+Four Factor Team Histories
+
+`[cbd_torvik_conf_factors()](https://cbbdata.aweatherman.com/reference/cbd_torvik_conf_factors.html)`
+
+Four Factor Conference Splits
+
+Game Data
+---------
+
+Functions for grabbing game-level data
+
+`[cbd_torvik_game_box()](https://cbbdata.aweatherman.com/reference/cbd_torvik_game_box.html)`
+
+Barttorvik Game Box Stats
+
+`[cbd_torvik_game_factors()](https://cbbdata.aweatherman.com/reference/cbd_torvik_game_factors.html)`
+
+Barttorvik Game Four Factors
+
+`[cbd_torvik_game_stats()](https://cbbdata.aweatherman.com/reference/cbd_torvik_game_stats.html)`
+
+Barttorvik Full Game Stats
+
+`[cbd_torvik_season_schedule()](https://cbbdata.aweatherman.com/reference/cbd_torvik_season_schedule.html)`
+
+Barttorvik Season Schedules
+
+`[cbd_torvik_team_schedule()](https://cbbdata.aweatherman.com/reference/cbd_torvik_team_schedule.html)`
+
+Barttorvik Team Season Schedules
+
+`[cbd_add_net_quad()](https://cbbdata.aweatherman.com/reference/cbd_add_net_quad.html)`
+
+Add Net Rankings and Quadrants to Data
+
+Predictions
+-----------
+
+Functions for running T-Rank predictions and Monte Carlo simulations
+
+`[cbd_torvik_game_prediction()](https://cbbdata.aweatherman.com/reference/cbd_torvik_game_prediction.html)`
+
+T-Rank Game Predictions
+
+`[cbd_torvik_season_prediction()](https://cbbdata.aweatherman.com/reference/cbd_torvik_season_prediction.html)`
+
+T-Rank Season Predictions
+
+`[cbd_torvik_season_simulation()](https://cbbdata.aweatherman.com/reference/cbd_torvik_season_simulation.html)`
+
+T-Rank Season Simulation
+
+Tournament Results + Resumes
+----------------------------
+
+Functions for grabbing historical tournament performance and team sheets
+
+`[cbd_torvik_current_resume()](https://cbbdata.aweatherman.com/reference/cbd_torvik_current_resume.html)`
+
+Get Current Tournament Resumes
+
+`[cbd_torvik_ncaa_results()](https://cbbdata.aweatherman.com/reference/cbd_torvik_ncaa_results.html)`
+
+Get NCAA Tournament Results
+
+`[cbd_torvik_ncaa_sheets()](https://cbbdata.aweatherman.com/reference/cbd_torvik_ncaa_sheets.html)`
+
+Get Committee Tournament Sheets
+
+`[cbd_torvik_resume_database()](https://cbbdata.aweatherman.com/reference/cbd_torvik_resume_database.html)`
+
+Get Selection Sunday Resumes
+
+`[cbd_torvik_similar_resumes()](https://cbbdata.aweatherman.com/reference/cbd_torvik_similar_resumes.html)`
+
+Similar Team Resumes
+
+Other
+-----
+
+`[cbd_match_teams()](https://cbbdata.aweatherman.com/reference/cbd_match_teams.html)`
+
+Generate a team matching dictionary
+
+`[cbd_create_account()](https://cbbdata.aweatherman.com/reference/cbd_create_account.html)`
+
+Register for a CBBData Account
+
+`[cbd_login()](https://cbbdata.aweatherman.com/reference/cbd_login.html)`
+
+Log-In to CBBData API
+
+`[cbd_kenpom_authorization()](https://cbbdata.aweatherman.com/reference/cbd_kenpom_authorization.html)`
+
+Authorize your account with KenPom
+
+`[cbd_teams()](https://cbbdata.aweatherman.com/reference/cbd_teams.html)`
+
+CBBData Team Database

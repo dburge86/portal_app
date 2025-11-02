@@ -1,0 +1,170 @@
+// Prisma schema for SQLite (easy to switch to Postgres later)
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+// SQLite doesn't support enums - using String instead
+// Role values: "admin" | "viewer"
+
+model User {
+  id            String   @id @default(cuid())
+  name          String?
+  email         String?  @unique
+  emailVerified DateTime?
+  image         String?
+  role          String   @default("viewer") // "admin" | "viewer"
+
+  accounts      Account[]
+  sessions      Session[]
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String?
+  access_token      String?
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String?
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+}
+
+// Core domain models
+
+model Team {
+  id         String   @id @default(cuid())
+  name       String
+  nickname   String?
+  conference String?
+
+  playersPrev Player[] @relation("PrevTeam")
+  playersComm Player[] @relation("CommTeam")
+  transfersFrom Transfer[] @relation("FromTeam")
+  transfersTo   Transfer[] @relation("ToTeam")
+}
+
+model Player {
+  id              String   @id @default(cuid())
+  name            String
+  position        String?
+  height          Int?     // inches
+  weight          Int?     // lbs
+  classYear       Int?
+  previousTeamId  String?
+  committedTeamId String?
+  portalStatus    String   // "in_portal" | "committed" | "withdrawn"
+  measurables     String?  // JSON stored as string
+
+  previousTeam Team?  @relation("PrevTeam", fields: [previousTeamId], references: [id])
+  committedTeam Team? @relation("CommTeam", fields: [committedTeamId], references: [id])
+
+  seasonStats SeasonStat[]
+  transfers   Transfer[]
+
+  @@index([position])
+  @@index([portalStatus])
+}
+
+model SeasonStat {
+  id      String  @id @default(cuid())
+  player  Player  @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  playerId String
+  season   Int
+
+  bpm     Float?
+  obpm    Float?
+  dbpm    Float?
+  offEff  Float?
+  defEff  Float?
+  usage   Float?
+  tsPct   Float?
+  efgPct  Float?
+  p3Pct   Float?  // 3pPct
+  ftPct   Float?
+  astPct  Float?
+  tovPct  Float?
+  oRebPct Float?
+  dRebPct Float?
+  stlPct  Float?
+  blkPct  Float?
+  minutes Float?
+
+  @@index([playerId, season])
+}
+
+model Transfer {
+  id             String   @id @default(cuid())
+  player         Player   @relation(fields: [playerId], references: [id], onDelete: Cascade)
+  playerId       String
+  fromTeam       Team?    @relation("FromTeam", fields: [fromTeamId], references: [id])
+  fromTeamId     String?
+  toTeam         Team?    @relation("ToTeam", fields: [toTeamId], references: [id])
+  toTeamId       String?
+  portalDate     DateTime?
+  commitmentDate DateTime?
+  status         String?
+  sourceRef      String?
+
+  @@index([playerId])
+  @@index([fromTeamId])
+  @@index([toTeamId])
+}
+
+// SQLite doesn't support enums - using String instead
+// AnalysisSubjectType values: "player" | "comparison" | "teamfit"
+
+model Analysis {
+  id            String   @id @default(cuid())
+  subjectType   String   // "player" | "comparison" | "teamfit"
+  subjectKey    String   // e.g., playerId or "id1|id2"
+  provider      String   // "gemini" | "grok" | custom
+  model         String
+  promptVersion String
+  content       String   // JSON stored as string
+  createdAt     DateTime @default(now())
+  expiresAt     DateTime
+
+  @@index([subjectType, subjectKey, provider, promptVersion])
+}
+
+model IngestionRun {
+  id         String   @id @default(cuid())
+  source     String
+  startedAt  DateTime
+  finishedAt DateTime?
+  itemCounts String?  // JSON stored as string
+  success    Boolean
+  message    String?
+}
+

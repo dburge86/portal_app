@@ -1,0 +1,4567 @@
+├── .DS_Store
+├── .Rbuildignore
+├── .github
+    ├── .gitignore
+    └── workflows
+    │   └── pkgdown.yaml
+├── .gitignore
+├── DESCRIPTION
+├── LICENSE
+├── LICENSE.md
+├── NAMESPACE
+├── NEWS.md
+├── R
+    ├── .DS_Store
+    ├── cbbdata-package.R
+    ├── cbd_add_net_quad.R
+    ├── cbd_all_metrics.R
+    ├── cbd_ap_rankings.R
+    ├── cbd_bpi_ratings.R
+    ├── cbd_create_account.R
+    ├── cbd_kenpom_authorization.R
+    ├── cbd_kenpom_ratings.R
+    ├── cbd_kenpom_ratings_archive.R
+    ├── cbd_login.R
+    ├── cbd_match_teams.R
+    ├── cbd_net_archive.R
+    ├── cbd_teams.R
+    ├── cbd_torvik_conf_factors.R
+    ├── cbd_torvik_current_resume.R
+    ├── cbd_torvik_game_box.R
+    ├── cbd_torvik_game_factors.R
+    ├── cbd_torvik_game_prediction.R
+    ├── cbd_torvik_game_stats.R
+    ├── cbd_torvik_ncaa_results.R
+    ├── cbd_torvik_ncaa_sheets.R
+    ├── cbd_torvik_player_game.R
+    ├── cbd_torvik_player_season.R
+    ├── cbd_torvik_player_split.R
+    ├── cbd_torvik_ratings.R
+    ├── cbd_torvik_ratings_archive.R
+    ├── cbd_torvik_resume_database.R
+    ├── cbd_torvik_season_prediction.R
+    ├── cbd_torvik_season_schedule.R
+    ├── cbd_torvik_season_simulation.R
+    ├── cbd_torvik_similar_resumes.R
+    ├── cbd_torvik_team_factors.R
+    ├── cbd_torvik_team_history.R
+    ├── cbd_torvik_team_schedule.R
+    ├── cbd_torvik_team_split.R
+    ├── utils-pipe.R
+    └── utils.R
+├── README.Rmd
+├── README.md
+├── _pkgdown.yml
+├── cbbdata.Rproj
+├── data
+    ├── dictionary_kenpom_ratings.csv
+    ├── dictionary_torvik_conf_factors.csv
+    ├── dictionary_torvik_current_resume.csv
+    ├── dictionary_torvik_game_box.csv
+    ├── dictionary_torvik_game_factors.csv
+    ├── dictionary_torvik_game_stats.csv
+    ├── dictionary_torvik_ncaa_results.csv
+    ├── dictionary_torvik_player_game.csv
+    ├── dictionary_torvik_player_season.csv
+    ├── dictionary_torvik_ratings.csv
+    ├── dictionary_torvik_team_split.csv
+    └── last_sim_dates.rda
+├── man
+    ├── .DS_Store
+    ├── cbbdata-package.Rd
+    ├── cbd_add_net_quad.Rd
+    ├── cbd_all_metrics.Rd
+    ├── cbd_ap_rankings.Rd
+    ├── cbd_bpi_ratings.Rd
+    ├── cbd_create_account.Rd
+    ├── cbd_kenpom_authorization.Rd
+    ├── cbd_kenpom_ratings.Rd
+    ├── cbd_kenpom_ratings_archive.Rd
+    ├── cbd_login.Rd
+    ├── cbd_match_teams.Rd
+    ├── cbd_net_archive.Rd
+    ├── cbd_teams.Rd
+    ├── cbd_torvik_conf_factors.Rd
+    ├── cbd_torvik_current_resume.Rd
+    ├── cbd_torvik_game_box.Rd
+    ├── cbd_torvik_game_factors.Rd
+    ├── cbd_torvik_game_prediction.Rd
+    ├── cbd_torvik_game_stats.Rd
+    ├── cbd_torvik_ncaa_results.Rd
+    ├── cbd_torvik_ncaa_sheets.Rd
+    ├── cbd_torvik_player_game.Rd
+    ├── cbd_torvik_player_season.Rd
+    ├── cbd_torvik_player_split.Rd
+    ├── cbd_torvik_ratings.Rd
+    ├── cbd_torvik_ratings_archive.Rd
+    ├── cbd_torvik_resume_database.Rd
+    ├── cbd_torvik_season_prediction.Rd
+    ├── cbd_torvik_season_schedule.Rd
+    ├── cbd_torvik_season_simulation.Rd
+    ├── cbd_torvik_similar_resumes.Rd
+    ├── cbd_torvik_team_factors.Rd
+    ├── cbd_torvik_team_history.Rd
+    ├── cbd_torvik_team_schedule.Rd
+    ├── cbd_torvik_team_split.Rd
+    ├── figures
+    │   ├── README-unnamed-chunk-5-1.png
+    │   ├── README-unnamed-chunk-6-1.png
+    │   ├── gt_theme.png
+    │   ├── logo.png
+    │   └── with_logos.png
+    └── pipe.Rd
+├── pkgdown
+    └── favicon
+    │   ├── apple-touch-icon-120x120.png
+    │   ├── apple-touch-icon-152x152.png
+    │   ├── apple-touch-icon-180x180.png
+    │   ├── apple-touch-icon-60x60.png
+    │   ├── apple-touch-icon-76x76.png
+    │   ├── apple-touch-icon.png
+    │   ├── favicon-16x16.png
+    │   ├── favicon-32x32.png
+    │   └── favicon.ico
+└── vignettes
+    ├── .gitignore
+    └── articles
+        └── release.Rmd
+
+
+/.DS_Store:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/.DS_Store
+
+
+--------------------------------------------------------------------------------
+/.Rbuildignore:
+--------------------------------------------------------------------------------
+ 1 | ^.*\.Rproj$
+ 2 | ^\.Rproj\.user$
+ 3 | ^README\.Rmd$
+ 4 | ^LICENSE\.md$
+ 5 | ^_pkgdown\.yml$
+ 6 | ^docs$
+ 7 | ^pkgdown$
+ 8 | ^\.github$
+ 9 | ^vignettes/articles$
+10 | 
+
+
+--------------------------------------------------------------------------------
+/.github/.gitignore:
+--------------------------------------------------------------------------------
+1 | *.html
+2 | 
+
+
+--------------------------------------------------------------------------------
+/.github/workflows/pkgdown.yaml:
+--------------------------------------------------------------------------------
+ 1 | # Workflow derived from https://github.com/r-lib/actions/tree/v2/examples
+ 2 | # Need help debugging build failures? Start at https://github.com/r-lib/actions#where-to-find-help
+ 3 | on:
+ 4 |   push:
+ 5 |     branches: [main, master]
+ 6 |   pull_request:
+ 7 |     branches: [main, master]
+ 8 |   release:
+ 9 |     types: [published]
+10 |   workflow_dispatch:
+11 | 
+12 | name: pkgdown
+13 | 
+14 | jobs:
+15 |   pkgdown:
+16 |     runs-on: ubuntu-latest
+17 |     # Only restrict concurrency for non-PR jobs
+18 |     concurrency:
+19 |       group: pkgdown-${{ github.event_name != 'pull_request' || github.run_id }}
+20 |     env:
+21 |       GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
+22 |     permissions:
+23 |       contents: write
+24 |     steps:
+25 |       - uses: actions/checkout@v3
+26 | 
+27 |       - uses: r-lib/actions/setup-pandoc@v2
+28 | 
+29 |       - uses: r-lib/actions/setup-r@v2
+30 |         with:
+31 |           use-public-rspm: true
+32 | 
+33 |       - uses: r-lib/actions/setup-r-dependencies@v2
+34 |         with:
+35 |           extra-packages: any::pkgdown, local::.
+36 |           needs: website
+37 | 
+38 |       - name: Build site
+39 |         run: pkgdown::build_site_github_pages(new_process = FALSE, install = FALSE)
+40 |         shell: Rscript {0}
+41 | 
+42 |       - name: Deploy to GitHub pages 🚀
+43 |         if: github.event_name != 'pull_request'
+44 |         uses: JamesIves/github-pages-deploy-action@v4.4.1
+45 |         with:
+46 |           clean: false
+47 |           branch: gh-pages
+48 |           folder: docs
+49 | 
+
+
+--------------------------------------------------------------------------------
+/.gitignore:
+--------------------------------------------------------------------------------
+1 | .Rproj.user
+2 | .Rhistory
+3 | .RData
+4 | .Ruserdata
+5 | docs
+6 | 
+
+
+--------------------------------------------------------------------------------
+/DESCRIPTION:
+--------------------------------------------------------------------------------
+ 1 | Package: cbbdata
+ 2 | Type: Package
+ 3 | Title: API for College Basketball Data
+ 4 | Version: 0.3.0.9000
+ 5 | Authors@R: person("Andrew", "Weatherman", email = "andrew@aweatherman.com", 
+ 6 |   role = c("aut", "cre"))
+ 7 | Description: Provides direct access to clean and tidy college basketball data using the 
+ 8 |     CBBData API.
+ 9 | License: MIT + file LICENSE
+10 | Encoding: UTF-8
+11 | LazyData: true
+12 | RoxygenNote: 7.2.3
+13 | Imports: 
+14 |     arrow,
+15 |     cli,
+16 |     curl,
+17 |     data.table,
+18 |     dplyr,
+19 |     fasttime,
+20 |     glue,
+21 |     gt,
+22 |     httr,
+23 |     httr2,
+24 |     janitor,
+25 |     jsonlite,
+26 |     lubridate,
+27 |     magrittr,
+28 |     purrr,
+29 |     readr,
+30 |     rlang,
+31 |     rvest,
+32 |     stringr,
+33 |     tidyr,
+34 |     usethis,
+35 |     withr
+36 | Roxygen: list(markdown = TRUE)
+37 | URL: https://cbbdata.aweatherman.com/
+38 | BugReports: https://github.com/andreweatherman/cbbdata
+39 | Config/Needs/website: rmarkdown
+40 | Depends: 
+41 |     R (>= 2.10)
+42 | 
+
+
+--------------------------------------------------------------------------------
+/LICENSE:
+--------------------------------------------------------------------------------
+1 | YEAR: 2023
+2 | COPYRIGHT HOLDER: Andrew Weatherman
+3 | 
+
+
+--------------------------------------------------------------------------------
+/LICENSE.md:
+--------------------------------------------------------------------------------
+ 1 | # MIT License
+ 2 | 
+ 3 | Copyright (c) 2023 Andrew Weatherman
+ 4 | 
+ 5 | Permission is hereby granted, free of charge, to any person obtaining a copy
+ 6 | of this software and associated documentation files (the "Software"), to deal
+ 7 | in the Software without restriction, including without limitation the rights
+ 8 | to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ 9 | copies of the Software, and to permit persons to whom the Software is
+10 | furnished to do so, subject to the following conditions:
+11 | 
+12 | The above copyright notice and this permission notice shall be included in all
+13 | copies or substantial portions of the Software.
+14 | 
+15 | THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+16 | IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+17 | FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+18 | AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+19 | LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+20 | OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+21 | SOFTWARE.
+22 | 
+
+
+--------------------------------------------------------------------------------
+/NAMESPACE:
+--------------------------------------------------------------------------------
+ 1 | # Generated by roxygen2: do not edit by hand
+ 2 | 
+ 3 | export("%>%")
+ 4 | export(cbd_add_net_quad)
+ 5 | export(cbd_all_metrics)
+ 6 | export(cbd_ap_rankings)
+ 7 | export(cbd_bpi_ratings)
+ 8 | export(cbd_create_account)
+ 9 | export(cbd_kenpom_authorization)
+10 | export(cbd_kenpom_ratings)
+11 | export(cbd_kenpom_ratings_archive)
+12 | export(cbd_login)
+13 | export(cbd_match_teams)
+14 | export(cbd_net_archive)
+15 | export(cbd_teams)
+16 | export(cbd_torvik_conf_factors)
+17 | export(cbd_torvik_current_resume)
+18 | export(cbd_torvik_game_box)
+19 | export(cbd_torvik_game_factors)
+20 | export(cbd_torvik_game_prediction)
+21 | export(cbd_torvik_game_stats)
+22 | export(cbd_torvik_ncaa_results)
+23 | export(cbd_torvik_ncaa_sheets)
+24 | export(cbd_torvik_player_game)
+25 | export(cbd_torvik_player_season)
+26 | export(cbd_torvik_player_split)
+27 | export(cbd_torvik_ratings)
+28 | export(cbd_torvik_ratings_archive)
+29 | export(cbd_torvik_resume_database)
+30 | export(cbd_torvik_season_prediction)
+31 | export(cbd_torvik_season_schedule)
+32 | export(cbd_torvik_season_simulation)
+33 | export(cbd_torvik_similar_resumes)
+34 | export(cbd_torvik_team_factors)
+35 | export(cbd_torvik_team_history)
+36 | export(cbd_torvik_team_schedule)
+37 | export(cbd_torvik_team_split)
+38 | import(dplyr)
+39 | import(httr)
+40 | import(httr2)
+41 | importFrom(arrow,read_parquet)
+42 | importFrom(cli,cli_abort)
+43 | importFrom(cli,cli_div)
+44 | importFrom(cli,cli_text)
+45 | importFrom(cli,cli_warn)
+46 | importFrom(cli,col_br_red)
+47 | importFrom(cli,col_green)
+48 | importFrom(cli,col_red)
+49 | importFrom(curl,curl_fetch_memory)
+50 | importFrom(data.table,data.table)
+51 | importFrom(data.table,rbindlist)
+52 | importFrom(data.table,setDT)
+53 | importFrom(fasttime,fastDate)
+54 | importFrom(glue,glue)
+55 | importFrom(httr,modify_url)
+56 | importFrom(httr2,req_body_json)
+57 | importFrom(httr2,req_perform)
+58 | importFrom(httr2,request)
+59 | importFrom(httr2,resp_status)
+60 | importFrom(janitor,clean_names)
+61 | importFrom(jsonlite,fromJSON)
+62 | importFrom(lubridate,month)
+63 | importFrom(lubridate,year)
+64 | importFrom(magrittr,"%>%")
+65 | importFrom(magrittr,extract2)
+66 | importFrom(purrr,imap)
+67 | importFrom(purrr,map_chr)
+68 | importFrom(purrr,pluck)
+69 | importFrom(purrr,pmap)
+70 | importFrom(purrr,reduce)
+71 | importFrom(readr,parse_number)
+72 | importFrom(readr,read_csv)
+73 | importFrom(rlang,check_installed)
+74 | importFrom(rlang,expr)
+75 | importFrom(rlang,inform)
+76 | importFrom(rlang,list2)
+77 | importFrom(rlang,sym)
+78 | importFrom(rvest,html_table)
+79 | importFrom(rvest,read_html)
+80 | importFrom(stringr,str_c)
+81 | importFrom(tidyr,separate)
+82 | importFrom(usethis,edit_r_environ)
+83 | importFrom(withr,local_options)
+84 | 
+
+
+--------------------------------------------------------------------------------
+/NEWS.md:
+--------------------------------------------------------------------------------
+ 1 | # cbbdata (development version, 2024-07-20)
+ 2 | - Added [`cbd_net_archive`](https://cbbdata.aweatherman.com/reference/cbd_net_archive.html) to pull daily NET rankings, along with KenPom and Torvik ratings, from the 2023-24 season. This endpoint will update throughout the 2024-25 season. Prior data might be added in future versions.
+ 3 | - Added [`cbd_ap_rankings`](https://cbbdata.aweatherman.com/reference/cbd_ap_rankings.html)
+ 4 | 
+ 5 | # cbbdata 0.3.0
+ 6 | - Added [`cbd_bpi_ratings`](https://cbbdata.aweatherman.com/reference/cbd_bpi_ratings.html) to pull current ESPN BPI ratings + rankings, SOR/SOS, and tournament projections.
+ 7 | - Added [`cbd_all_metrics`](https://cbbdata.aweatherman.com/reference/cbd_all_metrics.html) to source Torvik, KenPom, BPI, SOR/SOS, and NET in one unified tibble.
+ 8 | - Added [`cbd_match_teams`](https://cbbdata.aweatherman.com/reference/cbd_match_teams.html) to build a team-matching named vector.
+ 9 | - KenPom authorization is no longer needed for [`cbd_kenpom_ratings`] (these ratings are public).
+10 | - Added [`cbd_torvik_team_schedule`](https://cbbdata.aweatherman.com/reference/cbd_torvik_team_schedule.html) to query team schedules
+11 | 
+12 | # cbbdata 0.2.0
+13 | 
+14 | - Removed `gt` table functions and moved to [`cbbplotR`](https://cbbplotr.aweatherman.com/articles/getting_started.html).
+15 | - Added [`cbd_add_net_quad`](https://cbbdata.aweatherman.com/reference/cbd_add_net_quad.html) function to automatically retrieve NET rankings, join them to data, and calculate quadrants.
+16 | 
+17 | # cbbdata 0.1.0
+18 | 
+19 | - Beta release; formally "announced" package via Twitter.
+20 | 
+
+
+--------------------------------------------------------------------------------
+/R/.DS_Store:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/R/.DS_Store
+
+
+--------------------------------------------------------------------------------
+/R/cbbdata-package.R:
+--------------------------------------------------------------------------------
+ 1 | #' @keywords internal
+ 2 | "_PACKAGE"
+ 3 | 
+ 4 | ## usethis namespace: start
+ 5 | #' @importFrom arrow read_parquet
+ 6 | #' @importFrom cli cli_div
+ 7 | #' @importFrom cli cli_text
+ 8 | #' @importFrom cli cli_warn
+ 9 | #' @importFrom cli col_br_red
+10 | #' @importFrom cli col_green
+11 | #' @importFrom cli col_red
+12 | #' @importFrom curl curl_fetch_memory
+13 | #' @importFrom data.table data.table
+14 | #' @importFrom data.table rbindlist
+15 | #' @importFrom data.table setDT
+16 | #' @importFrom fasttime fastDate
+17 | #' @importFrom httr modify_url
+18 | #' @importFrom httr2 req_body_json
+19 | #' @importFrom httr2 req_perform
+20 | #' @importFrom httr2 request
+21 | #' @importFrom httr2 resp_status
+22 | #' @importFrom magrittr %>%
+23 | #' @importFrom magrittr extract2
+24 | #' @importFrom purrr imap
+25 | #' @importFrom purrr map_chr
+26 | #' @importFrom purrr pmap
+27 | #' @importFrom purrr reduce
+28 | #' @importFrom rlang check_installed
+29 | #' @importFrom rlang expr
+30 | #' @importFrom rlang inform
+31 | #' @importFrom rlang list2
+32 | #' @importFrom rlang sym
+33 | #' @importFrom stringr str_c
+34 | #' @importFrom usethis edit_r_environ
+35 | ## usethis namespace: end
+36 | NULL
+37 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_add_net_quad.R:
+--------------------------------------------------------------------------------
+ 1 | #' Add Net Rankings and Quadrants to Data
+ 2 | #'
+ 3 | #' A utility function for adding current NET rankings and quadrant boundaries to
+ 4 | #' data.
+ 5 | #'
+ 6 | #' @param df Data frame to alter
+ 7 | #' @param net_team_col A column of team names which should be used to match
+ 8 | #'   against current NET rankings
+ 9 | #' @param net_col The name of your NET column (or the name to call the new NET
+10 | #'   column)
+11 | #' @param location_col The name of your game location column
+12 | #' @param add_net Should NET rankings first be added to your data? Set to FALSE
+13 | #'   if you already have NET rankings and reference that column name in
+14 | #'   `net_col.` Defaults to TRUE.
+15 | #'
+16 | #' @export
+17 | 
+18 | cbd_add_net_quad <- function(df, net_team_col = opp, net_col = net, location_col = location,
+19 |                      add_net = TRUE) {
+20 | 
+21 |   # convert string inputs to symbols
+22 |   location_col <- ensym(location_col)
+23 |   net_col <- ensym(net_col)
+24 |   net_team_col <- ensym(net_team_col)
+25 | 
+26 |   # if add_net is true, grab net rankings and join to data on net_team_col var.
+27 |   if(add_net) {
+28 |     net_data <- cbd_torvik_current_resume() %>%
+29 |       select(!! net_team_col := team, !! net_col := net)
+30 | 
+31 |     # join over the data on the `net_team_col` variable
+32 |     df <- df %>%
+33 |       left_join(net_data, by = as.character(net_team_col))
+34 |   }
+35 | 
+36 |   # define quadrants
+37 |   df <- df %>%
+38 |     mutate(quad = case_when(
+39 |       .data[[net_col]] <= ifelse(.data[[location_col]] == "H", 30, ifelse(.data[[location_col]] == "N", 50, 75)) ~ "Quadrant 1",
+40 |       .data[[net_col]] > ifelse(.data[[location_col]] == "H", 30, ifelse(.data[[location_col]] == "N", 50, 75)) &
+41 |         .data[[net_col]] <= ifelse(.data[[location_col]] == "H", 75, ifelse(.data[[location_col]] == "N", 100, 135)) ~ "Quadrant 2",
+42 |       .data[[net_col]] > ifelse(.data[[location_col]] == "H", 75, ifelse(.data[[location_col]] == "N", 100, 135)) &
+43 |         .data[[net_col]] <= ifelse(.data[[location_col]] == "H", 160, ifelse(.data[[location_col]] == "N", 200, 240)) ~ "Quadrant 3",
+44 |       .data[[net_col]] > ifelse(.data[[location_col]] == "H", 160, ifelse(.data[[location_col]] == "N", 200, 240)) ~ "Quadrant 4"
+45 |     ))
+46 | 
+47 |   return(df)
+48 | }
+49 | 
+50 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_all_metrics.R:
+--------------------------------------------------------------------------------
+ 1 | #' Get T-Rank, WAB, KP, BPI, SOR/SOS, and NET in one tibble
+ 2 | #'
+ 3 | #' @examples
+ 4 | #' \donttest{try(cbd_all_metrics())}
+ 5 | #' @export
+ 6 | cbd_all_metrics <- function(...) {
+ 7 | 
+ 8 |   # get trank and net // this takes a few seconds as it hits Barttorvik and not the API
+ 9 |   torvik_net <- cbbdata::cbd_torvik_current_resume() %>%
+10 |     dplyr::select(team, conf, trank_rating = barthag, trank_rank = t_rank, trank_off = adj_o,
+11 |            trank_off_rank = adj_o_rk, trank_def = adj_d, trank_def_rank = adj_d_rk, trank_tempo = adj_t,
+12 |            trank_tempo_rank = adj_t_rk, net_rank = net, wab, wab_rank = wab_rk)
+13 | 
+14 |   # get kenpom
+15 |   kp <- cbbdata::cbd_kenpom_ratings(year = 2024) %>%
+16 |     dplyr::select(team, kp_rating = adj_em, kp_rank = rk, kp_off = adj_o, kp_off_rank = adj_o_rk, kp_def = adj_d,
+17 |            kp_def_rank = adj_d_rk, kp_tempo = adj_t, kp_tempo_rk = adj_t_rk, kp_luck = luck, kp_luck_rk = luck_rk,
+18 |            w_l) %>%
+19 |     tidyr::separate(w_l, into = c('wins', 'losses'), sep = '-', convert = TRUE)
+20 | 
+21 |   # get bpi
+22 |   bpi <- cbd_bpi_ratings() %>%
+23 |     dplyr::select(team, bpi_rating = bpi_value, bpi_rank = bpi_rank, bpi_off = bpi_offense, bpi_off_rank = bpi_offense_rank,
+24 |            bpi_def = bpi_defense, bpi_def_rank = bpi_defense_rank, bpi_sor_rank = sor_rank, bpi_sos_rank = sos_rank,
+25 |            bpi_qual_wins = quality_wins, bpi_qual_losses = quality_losses)
+26 | 
+27 |   # join together and move wins after conf. name
+28 |   data <- list(torvik_net, kp, bpi) %>%
+29 |     purrr::reduce(left_join, by = "team") %>%
+30 |     dplyr::relocate(c(wins, losses), .after = c(conf, conf))
+31 | 
+32 | 
+33 |   return(data)
+34 | 
+35 | }
+36 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_ap_rankings.R:
+--------------------------------------------------------------------------------
+ 1 | #' AP Poll History
+ 2 | #'
+ 3 | #' Pulls AP poll history from 1949-Present
+ 4 | #'
+ 5 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 6 | #'   to the function. Else, you can filter on  `team`, `conf`, or `year`.
+ 7 | #'
+ 8 | #' @examples
+ 9 | #' \donttest{try(cbd_ap_polls(team = "Duke"))}
+10 | #' @export
+11 | cbd_ap_rankings <- function(...) {
+12 | 
+13 |   base_url <- 'https://www.cbbdata.com/api/rankings/ap?'
+14 | 
+15 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+16 | 
+17 |   return(data)
+18 | 
+19 | }
+20 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_bpi_ratings.R:
+--------------------------------------------------------------------------------
+ 1 | #' BPI Ratings and ESPN Projections
+ 2 | #'
+ 3 | #' Pulls current BPI ratings and ESPN season and tournament projections.
+ 4 | #'
+ 5 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 6 | #'   to the function. Else, you can filter on  `team` or `conf`.
+ 7 | #'                                                                         |
+ 8 | #' @examples
+ 9 | #' \donttest{try(cbd_bpi_ratings(conf = 'ACC'))}
+10 | #' @export
+11 | cbd_bpi_ratings <- function(...) {
+12 | 
+13 |   base_url <- 'https://www.cbbdata.com/api/espn/bpi?'
+14 | 
+15 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+16 | 
+17 |   return(data)
+18 | 
+19 | }
+20 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_create_account.R:
+--------------------------------------------------------------------------------
+ 1 | #' Register for a CBBData Account
+ 2 | #'
+ 3 | #' Allows a user to create a CBBData API account to retrieve an API key
+ 4 | #'
+ 5 | #' @param username Username
+ 6 | #' @param email Email
+ 7 | #' @param password Password
+ 8 | #' @param confirm_password Re-enter password
+ 9 | #' @import httr2
+10 | #' @importFrom cli col_green col_br_red
+11 | #' @export
+12 | cbd_create_account <- function(username, email, password, confirm_password) {
+13 | 
+14 |   url <- 'https://www.cbbdata.com/api/auth/register'
+15 | 
+16 |   resp <- request(url) %>%
+17 |     req_body_json(
+18 |       list(
+19 |         username = username,
+20 |         email = email,
+21 |         password = password,
+22 |         confirm_password = confirm_password
+23 |       )
+24 |     ) %>%
+25 |     req_perform()
+26 | 
+27 |   if (resp_status(resp) == 201) {
+28 |     # return confirmation
+29 |     return(cat(col_green('Account registered! Use `cbd_login` to get your API key.')))
+30 | 
+31 |   }
+32 | 
+33 |   else if (resp_status(resp) != 201) {
+34 |     return(cat(col_br_red('Incorrect username or password!')))
+35 |   }
+36 | 
+37 | }
+38 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_kenpom_authorization.R:
+--------------------------------------------------------------------------------
+ 1 | #' Authorize your account with KenPom
+ 2 | #'
+ 3 | #' Grants a user access to KenPom endpoints if they have an active KenPom
+ 4 | #' account.
+ 5 | #'
+ 6 | #' Your CBBData account email must match your KenPom email. Pass through your
+ 7 | #' KenPom password. You will be asked to reauthorize on your KenPom account
+ 8 | #' expiration date.
+ 9 | #'
+10 | #' @param password KenPom password, NOT CBBData password.
+11 | #' @import httr2
+12 | #' @importFrom cli col_green col_red
+13 | #' @export
+14 | cbd_kenpom_authorization <- function(password) {
+15 | 
+16 |   url <- 'https://www.cbbdata.com/api/auth/access/kenpom'
+17 | 
+18 |   result <- request(url) %>%
+19 |     req_body_form(
+20 |         key = Sys.getenv('CBD_API_KEY'),
+21 |         password = password
+22 |       ) %>%
+23 |     req_perform() %>%
+24 |     resp_body_json()
+25 | 
+26 |   if(result$message == 'KenPom access granted') {
+27 |     cat(col_green('KenPom authorization granted!'))
+28 |   }
+29 | 
+30 |   else {
+31 |     cat(col_red('Invalid email or password. cbbdata email MUST match KenPom email!'))
+32 |   }
+33 | 
+34 | }
+35 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_kenpom_ratings.R:
+--------------------------------------------------------------------------------
+ 1 | #' Year-End KenPom Ratings
+ 2 | #'
+ 3 | #' Pulls year-end KenPom ratings and adjusted efficiencies from 2001-Present.
+ 4 | #'
+ 5 | #'
+ 6 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 7 | #'   to the function. Else, you can filter on  `team`, `conf`, `year`, or any
+ 8 | #'   other data column.
+ 9 | #'                                                                         |
+10 | #' @examples
+11 | #' \donttest{try(cbd_kenpom_ratings(year = 2023))}
+12 | #' @export
+13 | cbd_kenpom_ratings <- function(...) {
+14 | 
+15 |   base_url <- 'https://www.cbbdata.com/api/kenpom/ratings?'
+16 | 
+17 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+18 | 
+19 |   return(data)
+20 | 
+21 | }
+22 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_kenpom_ratings_archive.R:
+--------------------------------------------------------------------------------
+ 1 | #' Day-to-day KenPom Ratings
+ 2 | #'
+ 3 | #' Historical KenPom ratings + rankings from 2012-Present.
+ 4 | #'
+ 5 | #' Requires KenPom authorization. You can authorize with
+ 6 | #' `cbd_kenpom_authorization`.
+ 7 | #'
+ 8 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 9 | #'   to the function. Else, you can filter on  `team`, `conf`, `year`, or any
+10 | #'   other data column.
+11 | #'
+12 | #' @examples
+13 | #' \donttest{try(cbd_kenpom_ratings_archive(year = 2023))}
+14 | #' @export
+15 | cbd_kenpom_ratings_archive <- function(...) {
+16 | 
+17 |   base_url <- 'https://www.cbbdata.com/api/kenpom/ratings/archive?'
+18 | 
+19 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+20 | 
+21 |   return(data)
+22 | 
+23 | }
+24 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_login.R:
+--------------------------------------------------------------------------------
+ 1 | #' Log-In to CBBData API
+ 2 | #'
+ 3 | #' Retrieves a user's CBBData API key.
+ 4 | #'
+ 5 | #' If you are unsure on how to edit your `.Renviron` file, pass no arguments
+ 6 | #' through the function; it will walk you through the process and create a
+ 7 | #' persistent log-in. Else, pass your username and password through the function
+ 8 | #' to log-in for the current session only.
+ 9 | #'
+10 | #' @param username Username
+11 | #' @param password Password
+12 | #' @import httr2
+13 | #' @importFrom rlang inform
+14 | #' @importFrom purrr pluck
+15 | #' @importFrom cli col_green
+16 | #' @export
+17 | cbd_login <- function(username = Sys.getenv('CBD_USER'), password = Sys.getenv('CBD_PW')) {
+18 | 
+19 |   if (username == '' | password == '') {
+20 |     cbbdata:::first_log_in()
+21 |   }
+22 | 
+23 |   url <- 'https://www.cbbdata.com/api/auth/login'
+24 | 
+25 |   # try-catch to return error response
+26 |   tryCatch({
+27 |     resp <- request(url) %>%
+28 |       req_body_json(
+29 |         list(
+30 |           username = username,
+31 |           password = password
+32 |         )
+33 |       ) %>%
+34 |       req_perform()
+35 |   }, error = function(e) {inform(message = 'Invalid username or password!')})
+36 | 
+37 |   api_key <- resp %>%
+38 |     resp_body_json() %>%
+39 |     pluck(1)
+40 | 
+41 |   # set as environment variable
+42 |   Sys.setenv(CBD_API_KEY = api_key)
+43 | 
+44 |   # return confirmation
+45 |   return(cat(col_green('API Key set!')))
+46 | 
+47 | }
+48 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_match_teams.R:
+--------------------------------------------------------------------------------
+ 1 | #' Generate a team matching dictionary
+ 2 | #'
+ 3 | #' A utility function that returns a named vector to be used as a matching
+ 4 | #' dictionary.
+ 5 | #'
+ 6 | #' @examples
+ 7 | #' \donttest{try(cbd_match_teams()['Duke Blue Devils'])}
+ 8 | #' @export
+ 9 | 
+10 | cbd_match_teams <- function() {
+11 | 
+12 |   teams <- cbbdata::cbd_teams() %>%
+13 |     dplyr::select(-c(arena_lon, arena_lat, espn_logo, espn_dark_logo, logo, wordmark, color, alt_color, primary_arena, capacity, arena_elevation, arena_elevation_rank))  %>%
+14 |     tidyr::pivot_longer(-common_team)
+15 | 
+16 |   team_matching <- teams %>% dplyr::pull('common_team') %>%
+17 |     rlang::set_names(teams$value)
+18 | 
+19 |   return(team_matching)
+20 | 
+21 | }
+22 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_net_archive.R:
+--------------------------------------------------------------------------------
+ 1 | #' Daily NET Rankings
+ 2 | #'
+ 3 | #' Pulls daily NET rankings along with other metrics from the 2023-24 season.
+ 4 | #'
+ 5 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 6 | #'   to the function. Else, you can filter on  `team`, `conf`, or `year`.
+ 7 | #'
+ 8 | #' @examples
+ 9 | #' \donttest{try(cbd_net_archive(team = "Duke"))}
+10 | #' @export
+11 | cbd_net_archive <- function(...) {
+12 | 
+13 |   base_url <- 'https://www.cbbdata.com/api/rankings/net?'
+14 | 
+15 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+16 | 
+17 |   return(data)
+18 | 
+19 | }
+20 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_teams.R:
+--------------------------------------------------------------------------------
+ 1 | #' CBBData Team Database
+ 2 | #'
+ 3 | #' Pulls team matching dictionary + logos, colors, and wordmarks.
+ 4 | #'
+ 5 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 6 | #'   to the function.
+ 7 | #'
+ 8 | #' @examples
+ 9 | #' \donttest{try(cbd_teams())}
+10 | #' @export
+11 | cbd_teams <- function(...) {
+12 | 
+13 |   base_url <- 'https://www.cbbdata.com/api/data/teams?'
+14 | 
+15 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+16 | 
+17 |   return(data)
+18 | 
+19 | }
+20 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_conf_factors.R:
+--------------------------------------------------------------------------------
+ 1 | #' Four Factor Conference Splits
+ 2 | #'
+ 3 | #' Split conference-wide four factor data on a number of variables.
+ 4 | #'
+ 5 | #' @returns Returns a tibble with four factor (and other!) data.
+ 6 | #' @param year Chosen year
+ 7 | #' @param venue Game venue ('all', 'home', 'away', 'neutral', 'road'). Defaults
+ 8 | #'   to 'all'.
+ 9 | #' @param game_type Game type ('all', 'nc', 'conf', 'reg', 'post', 'ncaa').
+10 | #'   Defaults to 'all'.
+11 | #' @param quad Quad. rank of game ('1', '2', '3', '4', 'all') and quads are
+12 | #'   cumulative (games <= quad selection). Defaults to 'all', which is all games
+13 | #'   (all games Q4 or "better"/"lower").
+14 | #' @param top Games against Top X opponents. Defaults to 0, which is "all"
+15 | #'   games.
+16 | #' @param start Game start date (YYYYMMDD format).
+17 | #' @param end Game end date (YYYYMMDD format).
+18 | #' @import dplyr
+19 | #' @import httr
+20 | #' @importFrom withr local_options
+21 | #' @importFrom cli cli_abort
+22 | #' @importFrom readr read_csv
+23 | #' @importFrom magrittr %>%
+24 | #' @examples
+25 | #' \donttest{try(cbd_torvik_conf_factors(2023, start = '20230101'))}
+26 | #'
+27 | #' @export
+28 | cbd_torvik_conf_factors <- function(year, venue = "all", game_type = "all", quad = "all", top = 0, start = NULL, end = NULL) {
+29 | 
+30 |   suppressWarnings({
+31 |     # default PC user-agent gets blocked on barttorvik.com
+32 |     local_options(HTTPUserAgent='CBB-DATA')
+33 | 
+34 |     if (!(is.numeric(year) && nchar(year) == 4 && year >= 2008)) {
+35 |       cli_abort("Enter a valid year as a number (YYYY). Data only goes back to 2008!")
+36 |     }
+37 | 
+38 |     cbbdata:::validate_input(venue, c('all', 'home', 'away', 'neutral', 'road'), "Please input correct venue value (see details)")
+39 |     cbbdata:::validate_input(game_type, c('all', 'nc', 'conf', 'reg', 'post', 'ncaa'), "Please input correct type value (see details)")
+40 |     cbbdata:::validate_input(quad, c('1', '2', '3', '4', 'all'), "Please input correct quad value (see details)")
+41 | 
+42 |     # convert args. to url naming conventions
+43 |     v <- switch(venue, all = "All", home = "H", away = "A", neutral = "N", road = "A-N")
+44 |     t <- switch(game_type, all = "All", nc = "N", conf = "C", reg = "R", post = "P", ncaa = "T")
+45 |     q <- switch(quad, '1' = "1", '2' = "2", '3' = "3", '4' = "4", 'all' = "5")
+46 | 
+47 |     # build url
+48 |     data_url <- cbbdata:::generate_trank_factors_url(year, q, v, t, top, start, end, conf = 1)
+49 | 
+50 |     # set vector w/ header names // I don't know what some of these columns are referring to
+51 |     data_names <- c("conf", "adj_o", "adj_d", "barthag", "drop", "wins", "games", "efg", "def_efg", "ftr", "def_ftr",
+52 |                     "tov_rate", "def_tov_rate", "oreb_rate", "dreb_rate", "drop2", "two_pt_pct", "def_two_pt_pct", "three_pt_pct",
+53 |                     "def_three_pt_pct", "block_rate", "block_rate_allowed", "assist_rate", "def_assist_rate", "three_fg_rate",
+54 |                     "def_three_fg_rate", "adj_t", "drop3", "drop4", "drop5", "year", "drop6", "drop7", "drop8", "wab", "ft_pct", "def_ft_pct")
+55 | 
+56 |     data <- read_csv(data_url, col_names = FALSE, show_col_types = FALSE) %>%
+57 |       setNames(data_names)
+58 | 
+59 |     data <- data %>%
+60 |       mutate(losses = games - wins) %>%
+61 |       # reorder cols.
+62 |       select(conf, games, wins, losses, adj_t, adj_o, adj_d, barthag, efg, def_efg, ftr, def_ftr,
+63 |                     oreb_rate, dreb_rate, tov_rate, def_tov_rate, two_pt_pct, three_pt_pct, ft_pct, def_two_pt_pct,
+64 |                     def_three_pt_pct, def_ft_pct, three_fg_rate, def_three_fg_rate, block_rate, block_rate_allowed,
+65 |                     assist_rate, def_assist_rate, wab, year) %>%
+66 |       arrange(desc(barthag))
+67 | 
+68 |     return(data)
+69 |   })
+70 | 
+71 | }
+72 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_current_resume.R:
+--------------------------------------------------------------------------------
+ 1 | #' Get Current Tournament Resumes
+ 2 | #'
+ 3 | #' Returns a tibble with current NCAA Tournament resume data
+ 4 | #'
+ 5 | #' @returns Returns a tibble with the following columns:
+ 6 |   #' |**Column**   |**Description**                                                     |
+ 7 |   #' |:--------|:---------------------------------------------------------------|
+ 8 |   #' |seed     |NCAA Seed                                                       |
+ 9 |   #' |team     |Team                                                            |
+10 |   #' |conf     |Conference                                                      |
+11 |   #' |barthag  |Barthag rating (prob. of beating average team on neutral court) |
+12 |   #' |t_rank   |Barthag rank                                                    |
+13 |   #' |net      |NCAA Net rank                                                   |
+14 |   #' |elo      |ELO rank (Barttorvik)                                           |
+15 |   #' |resume   |Resume rank (Barttorvik)                                        |
+16 |   #' |wab_rk   |Wins Above Bubble raking                                        |
+17 |   #' |wab      |Wins above/below bubble team expectation                        |
+18 |   #' |quad1    |Quad 1 record (current)                                         |
+19 |   #' |quad2    |Quad 2 record (current)                                         |
+20 |   #' |quad3    |Quad 3 record (current)                                         |
+21 |   #' |quad4    |Quad 4 record (current)                                         |
+22 |   #' |adj_o    |Adjusted offense (points per 100 possessions)                   |
+23 |   #' |adj_o_rk |Adjusted offense rank                                           |
+24 |   #' |adj_d    |Adjusted defense (points allowed per 100 possessions)           |
+25 |   #' |adj_d_rk |Adjusted defense rank                                           |
+26 |   #' |adj_t    |Adjusted tempo (possessions per game)                           |
+27 |   #' |adj_t_rk |Adjusted tempo rank                                             |
+28 | #' @import dplyr
+29 | #' @import httr
+30 | #' @importFrom withr local_options
+31 | #' @importFrom rvest read_html html_table
+32 | #' @importFrom janitor clean_names
+33 | #' @importFrom purrr pluck
+34 | #' @importFrom magrittr %>%
+35 | #' @examples
+36 | #' \donttest{try(cbd_torvik_current_resume())}
+37 | #'
+38 | #' @export
+39 | 
+40 | cbd_torvik_current_resume <- function() {
+41 | 
+42 |   cbbdata:::check_key() # ensure user is logged-in
+43 | 
+44 |   # get current ratings to join on more info to table
+45 |   current_ratings <- cbbdata::cbd_torvik_ratings(year = 2024) %>%
+46 |     select(team, t_rank = barthag_rk, barthag, adj_o, adj_o_rk, adj_d, adj_d_rk,
+47 |            adj_t, adj_t_rk, wab)
+48 | 
+49 |   # get actual net with full teams (not all teams in tranketology)
+50 |   local_options(HTTPUserAgent='CBB-DATA') # in case user on windows
+51 |   current_net <- read_html('https://barttorvik.com/net4cast.php?conlimit=All&now=1') %>%
+52 |     html_table() %>%
+53 |     pluck(1) %>%
+54 |     clean_names() %>%
+55 |     select(net = now, team, quad1, quad2, quad3, quad4)
+56 | 
+57 |   # scrape table
+58 |   data <- suppressWarnings({
+59 |     read_html('https://barttorvik.com/tranketology-now.php') %>%
+60 |       html_table() %>%
+61 |       pluck(1) %>%
+62 |       clean_names() %>%
+63 |       filter(!team %in% c('', 'First Teams Out')) %>% # throw out row sep.
+64 |       mutate(team = trimws(gsub('[*0-9]', '', team)),
+65 |              team = trimws(gsub(" FO| NO", '', team))) %>% # clean team name
+66 |       rename('wab_rk' = wab) %>% # rename wab col. to join on actual wab value.
+67 |       mutate(across(-c(team, conf), as.numeric)) %>%
+68 |       full_join(current_net, by = 'team') %>% # add current net
+69 |       left_join(current_ratings, by = 'team') %>% # add on trank data
+70 |       select(seed, team, conf, barthag, t_rank, net = net.y, elo, resume, wab_rk, wab,
+71 |              starts_with('quad'), starts_with('adj'))
+72 |   })
+73 | 
+74 |   return(data)
+75 | 
+76 | }
+77 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_game_box.R:
+--------------------------------------------------------------------------------
+ 1 | #' Barttorvik Game Box Stats
+ 2 | #'
+ 3 | #' Pulls final game box stats from 2008-Present.
+ 4 | #'
+ 5 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 6 | #'   to the function. Else, you can filter on  `year`, `team`, `date`, `conf`,
+ 7 | #'   or any other data column.
+ 8 | #'
+ 9 | #' @export
+10 | cbd_torvik_game_box <- function(...) {
+11 | 
+12 |   base_url <- 'https://www.cbbdata.com/api/torvik/game/box?'
+13 | 
+14 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+15 | 
+16 |   return(data)
+17 | 
+18 | }
+19 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_game_factors.R:
+--------------------------------------------------------------------------------
+ 1 | #' Barttorvik Game Four Factors
+ 2 | #'
+ 3 | #' Pulls final game four factors stats from 2008-Present.
+ 4 | #'
+ 5 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 6 | #'   to the function. Else, you can filter on  `year`, `team`, `date`, `conf`,
+ 7 | #'   or any other data column.
+ 8 | #'
+ 9 | #' @export
+10 | cbd_torvik_game_factors <- function(...) {
+11 | 
+12 |   base_url <- 'https://www.cbbdata.com/api/torvik/game/factors?'
+13 | 
+14 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+15 | 
+16 |   return(data)
+17 | 
+18 | }
+19 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_game_prediction.R:
+--------------------------------------------------------------------------------
+ 1 | #' T-Rank Game Predictions
+ 2 | #'
+ 3 | #' Returns projected tempo, points per possesssion, total points scored,
+ 4 | #' and win percentage for any matchup at any location back to the 2014-15
+ 5 | #' season using Barttorvik's formulas and data.
+ 6 | #'
+ 7 | #' @returns Returns a tibble with game predictions.
+ 8 | #' @param team Team 1 in matchup (primary team)
+ 9 | #' @param opp Team 2 in matchup (opponent)
+10 | #' @param date Date of game and must be a consecutive string in YYYYMMDD format
+11 | #'   (defaults to current day)
+12 | #' @param location Location of game relative to `team` ('H', 'A', or 'N'),
+13 | #'   defaults to 'H' (home)
+14 | #' @import dplyr
+15 | #' @importFrom httr modify_url
+16 | #' @importFrom jsonlite fromJSON
+17 | #' @importFrom magrittr %>%
+18 | #' @examples
+19 | #' \donttest{try(cbd_torvik_game_prediction('Duke', 'Charlotte', '20221110'))}
+20 | #'
+21 | #' @export
+22 | cbd_torvik_game_prediction <- function(team, opp, date = NULL, location = 'H') {
+23 | 
+24 |   cbbdata:::check_key() # ensure user is logged-in
+25 | 
+26 |   url <- modify_url(
+27 |     url = 'https://www.cbbdata.com/api/torvik/game/prediction?',
+28 |     query = list(
+29 |       key = Sys.getenv('CBD_API_KEY'),
+30 |       team = team,
+31 |       opp = opp,
+32 |       date = date,
+33 |       location = location
+34 |     )
+35 |   )
+36 | 
+37 |   data <- fromJSON(url)
+38 | 
+39 |   data <- tryCatch({
+40 |     data <- data %>%
+41 |       mutate(date = as.Date(as.POSIXct(date / 1000, origin = "1970-01-01", tz = "UTC"), format = "%Y-%m-%d"))
+42 |   }, error = function(e) {
+43 |     data <- data %>%
+44 |       mutate(date=as.Date(date, '%Y%m%d'))
+45 |   })
+46 | 
+47 |   return(data)
+48 | 
+49 | }
+50 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_game_stats.R:
+--------------------------------------------------------------------------------
+ 1 | #' Barttorvik Full Game Stats
+ 2 | #'
+ 3 | # Combines `cbd_torvik_game_box` and `cbd_torvik_game_factors` from
+ 4 | # 2008-Present.
+ 5 | #'
+ 6 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 7 | #'   to the function. Else, you can filter on  `year`, `team`, `date`, `conf`,
+ 8 | #'   or any other data column.
+ 9 | #'
+10 | #' @export
+11 | cbd_torvik_game_stats <- function(...) {
+12 | 
+13 |   base_url <- 'https://www.cbbdata.com/api/torvik/game/stats?'
+14 | 
+15 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+16 | 
+17 |   return(data)
+18 | 
+19 | }
+20 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_ncaa_results.R:
+--------------------------------------------------------------------------------
+ 1 | #' Get NCAA Tournament Results
+ 2 | #'
+ 3 | #' Returns a tibble with raw and adjusted NCAA tournament results by team,
+ 4 | #' coach, conference, or seed. Data runs from 2000-present.
+ 5 | #'
+ 6 | #' \itemize{\item PASE is the number of wins above or below seed expecation.
+ 7 | #' \item PAKE is the number of wins above or below KenPom expectation.}
+ 8 | #'
+ 9 | #' @returns Returns a tibble of adjusted and raw tournament results.
+10 | #' @param min_year Minimum year to pull (YYYY)
+11 | #' @param max_year Maximum year to pull (YYYY).
+12 | #' @param type Data split value, defaults to team ('team', 'coach', 'conf',
+13 | #'   'seed').
+14 | #' @import dplyr
+15 | #' @import httr
+16 | #' @importFrom withr local_options
+17 | #' @importFrom rvest read_html html_table
+18 | #' @importFrom janitor clean_names
+19 | #' @importFrom cli cli_abort
+20 | #' @importFrom purrr pluck
+21 | #' @importFrom magrittr %>%
+22 | #' @examples
+23 | #' \donttest{try(cbd_torvik_ncaa_results(min_year=2010, max_year=2015, type='conf'))}
+24 | #'
+25 | #' @export
+26 | 
+27 | cbd_torvik_ncaa_results <- function(min_year, max_year, type = 'team') {
+28 | 
+29 |   # type must match
+30 |   if(!type %in% c('team', 'conf', 'coach', 'seed')) {
+31 |         cli_abort(c('Unsupported `type`.',
+32 |                    'i' = 'Type must be one of: team, conf, coach, or seed.',
+33 |                    'x' = 'You called `type = {type}`'))
+34 |   }
+35 | 
+36 |   # build url to parse
+37 |   url <- modify_url(
+38 |     url = 'https://barttorvik.com/cgi-bin/ncaat.cgi',
+39 |     query = list(
+40 |       yrlow = min_year,
+41 |       yrhigh = max_year,
+42 |       type = type
+43 |     )
+44 |   )
+45 | 
+46 |   # scrape table
+47 |   local_options(HTTPUserAgent='CBB-DATA') # in case user on windows
+48 |   data <- suppressWarnings({
+49 |     read_html(url) %>%
+50 |       html_table() %>%
+51 |       pluck(1) %>%
+52 |       clean_names() %>%
+53 |       mutate(across(-2, ~ as.numeric(.x)),
+54 |              min_year = min_year,
+55 |              max_year = max_year)
+56 |   })
+57 | 
+58 |   return(data)
+59 | 
+60 | }
+61 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_ncaa_sheets.R:
+--------------------------------------------------------------------------------
+ 1 | #' Get Committee Tournament Sheets
+ 2 | #'
+ 3 | #' Returns a tibble with similar quality and resume metrics used by the NCAA
+ 4 | #' seeding committee. Data runs from 2019-present.
+ 5 | #'
+ 6 | #' @returns Returns a tibble with 16 columns:
+ 7 | #' \describe{
+ 8 | #'   \item{\code{team}}{character.}
+ 9 | #'   \item{\code{seed}}{double.}
+10 | #'   \item{\code{net}}{double. NCAA Net Ranking.}
+11 | #'   \item{\code{kpi_resume}}{double. KPI by Kevin Pauga. A resume metric.}
+12 | #'   \item{\code{sor_resume}}{double. Strength of record. A resume metric.}
+13 | #'   \item{\code{avg_resume}}{double. Average of resume rankings (NET, KPI, and
+14 | #'   SOR).}
+15 | #'   \item{\code{bpi_quality}}{double. BPI by ESPN. A quality metric.}
+16 | #'   \item{\code{kp_quality}}{double. KenPom ranking. A quality metric.}
+17 | #'   \item{\code{sag_quality}}{double. Sagarin ranking. A quality metrc.}
+18 | #'   \item{\code{avg_quality}}{double. Average of quality rankings (BPI, KP, and
+19 | #'   Sag).}
+20 | #'   \item{\code{q1a}}{character. Q1-A record.}
+21 | #'   \item{\code{q1}}{character. Q1 record. Home games vs. 1-30, neutral games
+22 | #'   vs. 1-50 teams, road games vs. 1-75 (NET rankings)}
+23 | #'   \item{\code{q2}}{character. Q2 record. Home games vs. 31-75, neutral games
+24 | #'   vs. 51-100, road games vs. 76-135 (NET rankings)}
+25 | #'   \item{\code{q1_2}}{character. Combined Q1 + Q2 record.}
+26 | #'   \item{\code{q3}}{character. Q3 record. Home games vs. 76-160, neutral games
+27 | #'   vs. 101-200, road games vs. 136-240 (NET rankings)}
+28 | #'   \item{\code{q4}}{character. Q4 record. Home games vs. 161-351, neutral
+29 | #'   games vs. 201-351, road games vs. 241-351 (NET rankings)}
+30 | #' }
+31 | #' @param year Defaults to current season (YYYY).
+32 | #' @import dplyr
+33 | #' @importFrom withr local_options
+34 | #' @importFrom rvest read_html html_table
+35 | #' @importFrom cli cli_abort
+36 | #' @importFrom purrr pluck
+37 | #' @importFrom tidyr separate
+38 | #' @importFrom glue glue
+39 | #' @importFrom magrittr %>%
+40 | #' @examples
+41 | #' \donttest{try(cbd_torvik_ncaa_sheets(year=2019))}
+42 | #'
+43 | #' @export
+44 | cbd_torvik_ncaa_sheets <- function(year) {
+45 | 
+46 |   # data only back to 2019
+47 |   if(year < 2019) {
+48 |          cli_abort(c('Unsupported `year`.',
+49 |                      'i' = 'Data only goes back to 2019.',
+50 |                      'x' = 'You requested `year = {year}`'))
+51 |   }
+52 | 
+53 |   # scrape
+54 |   local_options(HTTPUserAgent='CBB-DATA') # in case user on windows
+55 |   data <- suppressWarnings({
+56 |     read_html(glue('https://barttorvik.com/teamsheets.php?year={year}')) %>%
+57 |       html_table() %>%
+58 |       pluck(1) %>%
+59 |       setNames(c('rank', 'team', 'net', 'kpi_resume', 'sor_resume', 'avg_resume',
+60 |                  'bpi_quality', 'kp_quality', 'sag_quality', 'avg_quality',
+61 |                  'quad_1a', 'quad_1', 'quad_2', 'quad_1_and_2', 'quad_3', 'quad_4')) %>%
+62 |       slice(-1) %>% # drop first row // junk
+63 |       separate(team, into = c('team', 'seed'), sep = "(?<=\\D) (?=\\d)", convert = TRUE) # add seed
+64 |   })
+65 | 
+66 |   return(data)
+67 | }
+68 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_player_game.R:
+--------------------------------------------------------------------------------
+ 1 | #' Barttorvik Player Game Logs
+ 2 | #'
+ 3 | #' Pulls final player game logs from 2008-Present.
+ 4 | #'
+ 5 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 6 | #'   to the function. Else, you can filter on  `year`, `team`, `player`,or any
+ 7 | #'   other data column.
+ 8 | #'
+ 9 | #' @export
+10 | cbd_torvik_player_game <- function(...) {
+11 | 
+12 |   base_url <- 'https://www.cbbdata.com/api/torvik/player/game?'
+13 | 
+14 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+15 | 
+16 |   return(data)
+17 | 
+18 | }
+19 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_player_season.R:
+--------------------------------------------------------------------------------
+ 1 | #' Barttorvik Player Season Averages
+ 2 | #'
+ 3 | #' Pulls final player season averages from 2008-Present.
+ 4 | #'
+ 5 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 6 | #'   to the function. Else, you can filter on  `year`, `team`, `player`,or any
+ 7 | #'   other data column.
+ 8 | #'
+ 9 | #' @examples
+10 | #' \donttest{try(cbd_torvik_player_season(year = 2023, team = 'Duke'))}
+11 | #' @export
+12 | cbd_torvik_player_season <- function(...) {
+13 | 
+14 |   base_url <- 'https://www.cbbdata.com/api/torvik/player/season?'
+15 | 
+16 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+17 | 
+18 |   return(data)
+19 | 
+20 | }
+21 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_player_split.R:
+--------------------------------------------------------------------------------
+ 1 | #' Barttorvik Player Stat Splits
+ 2 | #'
+ 3 | #' Pulls final player season averages by split from 2008-Present.
+ 4 | #'
+ 5 | #' @param split The data will default to splitting on game result. If you want
+ 6 | #'   to split on a different level, you must specify. You can split on
+ 7 | #'   `location`, `game_type`, `month`, or `game_result` (default).
+ 8 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 9 | #'   to the function. Else, you can filter on  `year`, `team`, `player`, or any
+10 | #'   other data column.
+11 | #'
+12 | #' @importFrom glue glue
+13 | #' @examples
+14 | #' \donttest{try(cbd_torvik_player_split(year = 2023, team = 'Duke', split = 'game_result'))}
+15 | #'
+16 | #' @export
+17 | cbd_torvik_player_split <- function(split, ...) {
+18 | 
+19 |   base_url <-  glue('https://www.cbbdata.com/api/torvik/player/splits?split={split}')
+20 | 
+21 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+22 | 
+23 |   return(data)
+24 | 
+25 | }
+26 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_ratings.R:
+--------------------------------------------------------------------------------
+ 1 | #' Year-End T-Rank Ratings
+ 2 | #'
+ 3 | #' Pulls year-end T-Rank ratings and adjusted efficiencies from 2008-Present.
+ 4 | #'
+ 5 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 6 | #'   to the function. Else, you can filter on  `team`, `conf`, or `year`.
+ 7 | #'
+ 8 | #' @examples
+ 9 | #' \donttest{try(cbd_torvik_ratings(year = 2023))}
+10 | #' @export
+11 | cbd_torvik_ratings <- function(...) {
+12 | 
+13 |   base_url <- 'https://www.cbbdata.com/api/torvik/ratings?'
+14 | 
+15 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+16 | 
+17 |   return(data)
+18 | 
+19 | }
+20 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_ratings_archive.R:
+--------------------------------------------------------------------------------
+ 1 | #' Day-to-day T-Rank Ratings
+ 2 | #'
+ 3 | #' Historical T-Rank ratings + rankings from 2015-Present.
+ 4 | #'
+ 5 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 6 | #'   to the function. Else, you can filter on  `team`, `conf`, `year`, or any
+ 7 | #'   other data column.
+ 8 | #'
+ 9 | #' @examples
+10 | #' \donttest{try(cbd_torvik_ratings_archive(year = 2023, conf = 'ACC'))}
+11 | #' @export
+12 | cbd_torvik_ratings_archive <- function(...) {
+13 | 
+14 |   base_url <- 'https://www.cbbdata.com/api/torvik/ratings/archive?'
+15 | 
+16 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+17 | 
+18 |   return(data)
+19 | 
+20 | }
+21 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_resume_database.R:
+--------------------------------------------------------------------------------
+ 1 | #' Get Selection Sunday Resumes
+ 2 | #'
+ 3 | #' Returns a tibble with various resume-based metrics through Selection Sunday.
+ 4 | #' Data runs from 2008-present.
+ 5 | #'
+ 6 | #' @returns Returns a tibble with resume-based metrics.
+ 7 | #' @param n Number of teams to return (defaults to 500).
+ 8 | #' @param min_year Minimum year to pull (YYYY).
+ 9 | #' @param max_year Maximum year to pull (YYYY).
+10 | #' @param min_net Minimum NET to filter.
+11 | #' @param max_net Maximum NET to filter.
+12 | #' @param conf_group Filter by conference or conference groups (accepts any
+13 | #'   conference abbreviation, 'NCAA', 'Himajor', or 'mid').
+14 | #' @import dplyr
+15 | #' @import httr
+16 | #' @importFrom withr local_options
+17 | #' @importFrom rvest read_html html_table
+18 | #' @importFrom cli cli_abort
+19 | #' @importFrom janitor clean_names
+20 | #' @importFrom purrr pluck
+21 | #' @importFrom magrittr %>%
+22 | #' @examples
+23 | #' \donttest{try(cbd_torvik_resume_database(min_net = 1, max_net = 5))}
+24 | #'
+25 | #' @export
+26 | 
+27 | cbd_torvik_resume_database <- function(n = 500, min_year = 2008, max_year = 2024,
+28 |                                        min_net = NULL, max_net = NULL, conf_group = NULL) {
+29 | 
+30 |   # conference group must be valid
+31 |   if(!is.null(conf_group) && (!conf_group %in% c('All', 'NCAA', 'Himajor', 'mid'))) {
+32 |     cli_abort(c('Unsupported `conf_group`.',
+33 |                      'i' = 'conf_group must be one of: All, NCAA, Himajor, or mid.',
+34 |                      'x' = 'You called `conf_group = {conf_group}`'))
+35 |   }
+36 | 
+37 |   url <- modify_url(
+38 |     url = 'https://barttorvik.com/resume-compare-all.php?',
+39 |     query = list(
+40 |       start = min_year,
+41 |       end = max_year,
+42 |       netlow = min_net,
+43 |       nethigh = max_net,
+44 |       maxct = n,
+45 |       conlimit = conf_group
+46 |     )
+47 |   )
+48 | 
+49 |   # scrape table
+50 |   local_options(HTTPUserAgent='CBB-DATA') # in case user on windows
+51 |   data <- suppressWarnings({
+52 |     read_html(url) %>%
+53 |       html_table() %>%
+54 |       pluck(2) %>%
+55 |       clean_names() %>%
+56 |       rename('games_above_500' = x500,
+57 |              'q2_w' = q2w)
+58 |   })
+59 | 
+60 |   return(data)
+61 | 
+62 | }
+63 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_season_prediction.R:
+--------------------------------------------------------------------------------
+ 1 | #' T-Rank Season Predictions
+ 2 | #'
+ 3 | #' Returns projected tempo, points per possesssion, total points scored,
+ 4 | #' and win percentage for any team schedyle at any location back to the 2014-15
+ 5 | #' season using Barttorvik's formulas and data.
+ 6 | #'
+ 7 | #' @returns Returns a tibble with game predictions.
+ 8 | #' @param team Team to predict with.
+ 9 | #' @param year Year to run prediction on.
+10 | #' @param date Date of game and must be a consecutive string in YYYYMMDD format
+11 | #'   (defaults to current day).
+12 | #' @param include_postseason A boolean representing whether conference
+13 | #'   tournament and other postseason games should be included in the simulation
+14 | #'   (defaults to FALSE).
+15 | #' @import dplyr
+16 | #' @importFrom httr modify_url
+17 | #' @importFrom jsonlite fromJSON
+18 | #' @importFrom magrittr %>%
+19 | #' @examples
+20 | #' \donttest{try(cbd_torvik_season_prediction('Duke', 2023, '20230101'))}
+21 | #'
+22 | #' @export
+23 | cbd_torvik_season_prediction <- function(team, year, date = NULL, include_postseason = FALSE) {
+24 | 
+25 |   cbbdata:::check_key() # ensure user is logged-in
+26 | 
+27 |   url <- modify_url(
+28 |     url = 'https://www.cbbdata.com/api/torvik/season/prediction?',
+29 |     query = list(
+30 |       key = Sys.getenv('CBD_API_KEY'),
+31 |       team = team,
+32 |       year = year,
+33 |       date = date,
+34 |       postseason = include_postseason
+35 |     )
+36 |   )
+37 | 
+38 |   data <- fromJSON(url) %>%
+39 |     mutate(date = as.Date(as.POSIXct(date / 1000, origin = "1970-01-01", tz = "UTC"), format = "%Y-%m-%d"),
+40 |            simulate_date = as.Date(date, format = '%Y%m%d'),
+41 |            year = year)
+42 | 
+43 |   return(data)
+44 | 
+45 | }
+46 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_season_schedule.R:
+--------------------------------------------------------------------------------
+ 1 | #' Barttorvik Season Schedules
+ 2 | #'
+ 3 | #' Pulls season schedules from Barttorvik
+ 4 | #'
+ 5 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 6 | #'   to the function.
+ 7 | #'
+ 8 | #' @examples
+ 9 | #' \donttest{try(cbd_torvik_season_schedule(year = 2023))}
+10 | #'
+11 | #' @export
+12 | cbd_torvik_season_schedule <- function(...) {
+13 | 
+14 |   base_url <- 'https://www.cbbdata.com/api/torvik/schedules?'
+15 | 
+16 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+17 | 
+18 |   return(data)
+19 | 
+20 | }
+21 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_season_simulation.R:
+--------------------------------------------------------------------------------
+ 1 | #' T-Rank Season Simulation
+ 2 | #'
+ 3 | #' Run a simulation to determine how many games a team is projected to win using
+ 4 | #' their schedule at any given date in the season.
+ 5 | #'
+ 6 | #' @returns Returns a tibble with simulation results.
+ 7 | #' @param team Team to predict with.
+ 8 | #' @param year Year to run prediction on.
+ 9 | #' @param date Date of game and must be a consecutive string in YYYYMMDD format
+10 | #'   (defaults to current day).
+11 | #' @param simulations An integer representing how many sims. to run (defaults to
+12 | #'   10,000).
+13 | #' @param include_postseason A boolean representing whether conference
+14 | #'   tournament and other postseason games should be included in the simulation
+15 | #'   (defaults to FALSE).
+16 | #' @import dplyr
+17 | #' @importFrom httr modify_url
+18 | #' @importFrom jsonlite fromJSON
+19 | #' @importFrom magrittr %>%
+20 | #' @importFrom lubridate month
+21 | #' @examples
+22 | #' \donttest{try(cbd_torvik_season_simulation('Duke', 2023, date = '20230101'))}
+23 | #'
+24 | #' @export
+25 | cbd_torvik_season_simulation <- function(team, year, simulations = 10000, date = NULL,
+26 |                                          include_postseason = FALSE) {
+27 | 
+28 |   cbbdata:::check_key() # ensure user is logged-in
+29 | 
+30 |   if(is.null(date) & lubridate::month(Sys.Date()) %in% c(11:12, 1:4)) { date = gsub('-', '', Sys.Date() - 1) } else (date = cbbdata::last_sim_dates[as.character(year)])
+31 |   
+32 | 
+33 |   url <- modify_url(
+34 |     url = 'https://www.cbbdata.com/api/torvik/season/simulation?',
+35 |     query = list(
+36 |       key = Sys.getenv('CBD_API_KEY'),
+37 |       team = team,
+38 |       year = year,
+39 |       date = gsub('-', '', date),
+40 |       num_simulations = simulations,
+41 |       postseason = include_postseason
+42 |     )
+43 |   )
+44 | 
+45 |   data <- fromJSON(url) %>%
+46 |     mutate(simulate_date = as.Date(date, format = '%Y%m%d'),
+47 |            simulations = simulations,
+48 |            team = team,
+49 |            year = year)
+50 | 
+51 |   return(data)
+52 | 
+53 | }
+54 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_similar_resumes.R:
+--------------------------------------------------------------------------------
+ 1 | #' Similar Team Resumes
+ 2 | #'
+ 3 | #' Find which teams share similar pre-tournament resumes (2008-present).
+ 4 | #'
+ 5 | #' @returns Returns a tibble with pre-tournament resumes
+ 6 | #' @param team Chosen team
+ 7 | #' @param year Chosen year
+ 8 | #' @param conf_group Filter by conference or conference groups (accepts any
+ 9 | #'   conference abbreviation, 'NCAA', 'Himajor', or 'mid').
+10 | #' @param at_large_only Boolean to filter on at-large teams only (defaults to
+11 | #'   FALSE).
+12 | #' @param current_resume Boolean to filter on whether to use projected resume or
+13 | #'   current resume (defaults to projected resume; FALSE).
+14 | #' @param net_weight Weight to assign NET ranking (defaults to 1).
+15 | #' @param resume_weight Weight to assign resume (defaults to 1).
+16 | #' @param wab_weight Weight to assign 'Wins Above Bubble' (WAB) (defaults to 1).
+17 | #' @param elo_weight Weight to assign ELO (defaults to 1).
+18 | #' @param power_weight Weight to assign power rating (defaults to 1).
+19 | #' @import dplyr
+20 | #' @import httr
+21 | #' @importFrom withr local_options
+22 | #' @importFrom rvest read_html html_table
+23 | #' @importFrom cli cli_abort
+24 | #' @importFrom janitor clean_names
+25 | #' @importFrom purrr pluck
+26 | #' @importFrom magrittr %>%
+27 | #' @examples
+28 | #' \donttest{try(cbd_torvik_similar_resumes('Duke', 2023))}
+29 | #'
+30 | #' @export
+31 | cbd_torvik_similar_resumes <- function(team,
+32 |                                        year,
+33 |                                        conf_limit = 'All',
+34 |                                        at_large_only = FALSE,
+35 |                                        current_resume = FALSE,
+36 |                                        net_weight = 1,
+37 |                                        resume_weight = 1,
+38 |                                        wab_weight = 1,
+39 |                                        elo_weight = 1,
+40 |                                        power_weight = 1) {
+41 | 
+42 |   # build url to parse
+43 |   url <- modify_url(
+44 |     url = 'https://barttorvik.com/resume-compare.php?',
+45 |     query = list(
+46 |       team = team,
+47 |       year = year,
+48 |       conlimit = conf_limit,
+49 |       atlonly = ifelse(at_large_only = TRUE, 1, 0),
+50 |       now = ifelse(current_resume == TRUE, 1, 0),
+51 |       net = net_weight,
+52 |       resume = resume_weight,
+53 |       elo = elo_weight,
+54 |       power = power_weight
+55 |     )
+56 |   )
+57 | 
+58 |   # scrape table
+59 |   local_options(HTTPUserAgent='CBB-DATA') # in case user on windows
+60 |   suppressWarnings({
+61 |   data <- read_html(url) %>%
+62 |     html_table() %>%
+63 |     pluck(2) %>%
+64 |     janitor::clean_names() %>%
+65 |     select(-last_col()) %>% # throw out last column // junk
+66 |     slice(1:(n()-1)) %>% # drop last row
+67 |     mutate(across(year:seed, ~as.numeric(.x)))
+68 |   })
+69 | 
+70 | 
+71 |   return(data)
+72 | 
+73 | }
+74 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_team_factors.R:
+--------------------------------------------------------------------------------
+ 1 | #' Four Factor Team Splits
+ 2 | #'
+ 3 | #' Split team-wide four factor data on a number of variables.
+ 4 | #'
+ 5 | #' @returns Returns a tibble with four factor (and other!) data.
+ 6 | #' @param year Chosen year
+ 7 | #' @param venue Game venue ('all', 'home', 'away', 'neutral', 'road'). Defaults
+ 8 | #'   to 'all'.
+ 9 | #' @param game_type Game type ('all', 'nc', 'conf', 'reg', 'post', 'ncaa').
+10 | #'   Defaults to 'all'.
+11 | #' @param quad Quad. rank of game ('1', '2', '3', '4', 'all') and quads are
+12 | #'   cumulative (games <= quad selection). Defaults to 'all', which is all games
+13 | #'   (all games Q4 or "better"/"lower").
+14 | #' @param top Games against Top X opponents. Defaults to 0, which is "all"
+15 | #'   games.
+16 | #' @param start Game start date (YYYYMMDD format).
+17 | #' @param end Game end date (YYYYMMDD format).
+18 | #' @param no_bias Logical. `TRUE` will display T-Rank ratings with no preseason
+19 | #'   bias/weight.
+20 | #' @import dplyr
+21 | #' @import httr
+22 | #' @importFrom withr local_options
+23 | #' @importFrom cli cli_abort
+24 | #' @importFrom readr read_csv
+25 | #' @importFrom lubridate year
+26 | #' @importFrom magrittr %>%
+27 | #' @importFrom glue glue
+28 | #' @examples
+29 | #' \donttest{try(cbd_torvik_team_factors(2023, start = '20230101'))}
+30 | #'
+31 | #' @export
+32 | cbd_torvik_team_factors <- function(year = NULL, venue = "all", game_type = "all", quad = "4", top = 0, start = NULL, end = NULL, no_bias = FALSE) {
+33 | 
+34 |   suppressWarnings({
+35 |     # default PC user-agent gets blocked on barttorvik.com
+36 |     local_options(HTTPUserAgent='CBB-DATA')
+37 | 
+38 |     if (no_bias) {
+39 |       start <- glue('{year-1}-11-01')
+40 |     }
+41 | 
+42 |     # get conf. info to merge with
+43 | 
+44 |     if (is.null(year)) {
+45 |       parsed_year <- ifelse(is.null(start), lubridate::year(end), lubridate::year(start))
+46 |       conf_info <- cbbdata::cbd_torvik_ratings(year = parsed_year) %>% distinct(team, conf)
+47 |     }
+48 | 
+49 |     else {
+50 |       conf_info <- cbbdata::cbd_torvik_ratings(year = year) %>% distinct(team, conf)
+51 |     }
+52 | 
+53 |     cbbdata:::validate_input(venue, c('all', 'home', 'away', 'neutral', 'road'), "Please input correct venue value (see details)")
+54 |     cbbdata:::validate_input(game_type, c('all', 'nc', 'conf', 'reg', 'post', 'ncaa'), "Please input correct type value (see details)")
+55 |     cbbdata:::validate_input(quad, c('1', '2', '3', '4', 'all'), "Please input correct quad value (see details)")
+56 | 
+57 |     # convert args. to url naming conventions
+58 |     v <- switch(venue, all = "All", home = "H", away = "A", neutral = "N", road = "A-N")
+59 |     t <- switch(game_type, all = "All", nc = "N", conf = "C", reg = "R", post = "P", ncaa = "T")
+60 |     q <- switch(quad, '0' = "1", '1' = "2", '2' = "3", '3' = "4", '4' = "5")
+61 | 
+62 |     # build url
+63 |     data_url <- cbbdata:::generate_trank_factors_url(year, q, v, t, top, start, end)
+64 | 
+65 |     # set vector w/ header names // I don't know what some of these columns are referring to
+66 |     data_names <- c("team", "adj_o", "adj_d", "barthag", "drop", "wins", "games", "efg", "def_efg", "ftr", "def_ftr",
+67 |                     "tov_rate", "def_tov_rate", "oreb_rate", "dreb_rate", "drop2", "two_pt_pct", "def_two_pt_pct", "three_pt_pct",
+68 |                     "def_three_pt_pct", "block_rate", "block_rate_allowed", "assist_rate", "def_assist_rate", "three_fg_rate",
+69 |                     "def_three_fg_rate", "adj_t", "drop3", "drop4", "drop5", "year", "drop6", "drop7", "drop8", "wab", "ft_pct", "def_ft_pct")
+70 | 
+71 |     data <- read_csv(data_url, col_names = FALSE, show_col_types = FALSE) %>%
+72 |       setNames(data_names)
+73 | 
+74 |     data <- data %>%
+75 |       left_join(conf_info, by = 'team') %>%
+76 |       mutate(losses = games - wins) %>%
+77 |       # reorder cols.
+78 |       select(team, conf, games, wins, losses, adj_t, adj_o, adj_d, barthag, efg, def_efg, ftr, def_ftr,
+79 |                     oreb_rate, dreb_rate, tov_rate, def_tov_rate, two_pt_pct, three_pt_pct, ft_pct, def_two_pt_pct,
+80 |                     def_three_pt_pct, def_ft_pct, three_fg_rate, def_three_fg_rate, block_rate, block_rate_allowed,
+81 |                     assist_rate, def_assist_rate, wab, year) %>%
+82 |       arrange(desc(barthag))
+83 | 
+84 |     return(data)
+85 |   })
+86 | 
+87 | }
+88 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_team_history.R:
+--------------------------------------------------------------------------------
+ 1 | #' Four Factor Team Histories
+ 2 | #'
+ 3 | #' Returns a tibble with four factor team his
+ 4 | #'
+ 5 | #' @returns Returns a tibble with four factor history.
+ 6 | #' @param team team
+ 7 | #' @import dplyr
+ 8 | #' @import httr
+ 9 | #' @importFrom withr local_options
+10 | #' @importFrom rvest read_html html_table
+11 | #' @importFrom readr parse_number
+12 | #' @importFrom janitor clean_names
+13 | #' @importFrom purrr pluck
+14 | #' @importFrom magrittr %>%
+15 | #' @examples
+16 | #' \donttest{try(cbd_torvik_team_history(team = 'Duke'))}
+17 | #'
+18 | #' @export
+19 | 
+20 | cbd_torvik_team_history <- function(team) {
+21 |   suppressWarnings({
+22 | 
+23 |     local_options(HTTPUserAgent='CBB-DATA') # in case user on windows
+24 | 
+25 |     # prep team name for url
+26 |     team <- gsub(" ", "+", team)
+27 | 
+28 |     data <- read_html(paste0("https://barttorvik.com/team-history.php?team=", team)) %>%
+29 |       html_table() %>%
+30 |       pluck(1) %>%
+31 |       clean_names() %>%
+32 |       # clean the cols.
+33 |       separate(coach, into = c("coach", "more"), sep = "(?<=[a-z.])\\s*(?=[0-9])") %>%
+34 |       separate(more, into = c("seed", "finish"), sep = ",") %>%
+35 |       separate(rec, into = c("ov_rec", "conf_rec"), sep = "[\\(\\)]") %>%
+36 |       mutate(across(c(5, 7), ~trimws(.))) %>%
+37 |       mutate(
+38 |         seed = parse_number(seed),
+39 |         across(c(1, 2, 4, 9:22), as.numeric)
+40 |       ) %>%
+41 |       rename(
+42 |         "two_pct" = 20,
+43 |         "two_pct_d" = 21,
+44 |         "three_pct" = 22
+45 |       )
+46 |     return(data)
+47 |   })
+48 | }
+49 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_team_schedule.R:
+--------------------------------------------------------------------------------
+ 1 | #' Barttorvik Team Season Schedules
+ 2 | #'
+ 3 | #' Pulls season schedules from Barttorvik
+ 4 | #'
+ 5 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 6 | #'   to the function.
+ 7 | #'
+ 8 | #' @examples
+ 9 | #' \donttest{try(cbd_torvik_team_schedule(team = 'Duke', year = 2023))}
+10 | #'
+11 | #' @export
+12 | cbd_torvik_team_schedule <- function(...) {
+13 | 
+14 |   base_url <- 'https://www.cbbdata.com/api/torvik/team_schedules?'
+15 | 
+16 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+17 | 
+18 |   return(data)
+19 | 
+20 | }
+21 | 
+
+
+--------------------------------------------------------------------------------
+/R/cbd_torvik_team_split.R:
+--------------------------------------------------------------------------------
+ 1 | #' Barttorvik Team Stat Splits
+ 2 | #'
+ 3 | #' Pulls final team season averages by split from 2008-Present.
+ 4 | #'
+ 5 | #' @param split The data will default to splitting on game result. If you want
+ 6 | #'   to split on a different level, you must specify. You can split on
+ 7 | #'   `location`, `game_type`, `month`, or `game_result`.
+ 8 | #' @param ... OPTIONAL. To load the complete data set, pass no arguments through
+ 9 | #'   to the function. Else, you can filter on  `year`, `team`, `conf`, or any
+10 | #'   other data column.
+11 | #' @importFrom glue glue
+12 | #'
+13 | #' @examples
+14 | #' \donttest{try(cbd_torvik_team_split(year = 2023, split = 'month'))}
+15 | #'
+16 | #' @export
+17 | cbd_torvik_team_split <- function(split, ...) {
+18 | 
+19 |   base_url <-  glue('https://www.cbbdata.com/api/torvik/team/splits?split={split}')
+20 | 
+21 |   data <- cbbdata:::get_cbd_file(base_url, ...)
+22 | 
+23 |   return(data)
+24 | 
+25 | }
+26 | 
+
+
+--------------------------------------------------------------------------------
+/R/utils-pipe.R:
+--------------------------------------------------------------------------------
+ 1 | #' Pipe operator
+ 2 | #'
+ 3 | #' See \code{magrittr::\link[magrittr:pipe]{\%>\%}} for details.
+ 4 | #'
+ 5 | #' @name %>%
+ 6 | #' @rdname pipe
+ 7 | #' @keywords internal
+ 8 | #' @export
+ 9 | #' @importFrom magrittr %>%
+10 | #' @usage lhs \%>\% rhs
+11 | #' @param lhs A value or the magrittr placeholder.
+12 | #' @param rhs A function call using the magrittr semantics.
+13 | #' @return The result of calling `rhs(lhs)`.
+14 | NULL
+15 | 
+
+
+--------------------------------------------------------------------------------
+/R/utils.R:
+--------------------------------------------------------------------------------
+  1 | # function for users who have not stored their user or pw in their .environ file
+  2 | first_log_in <- function() {
+  3 | 
+  4 |   # set theme for emphasis
+  5 |   cli::cli_div(theme = list(span.emph = list(color = "green")))
+  6 | 
+  7 |   rlang::inform(
+  8 |     message = c('We notice that this is your first time logging into `cbbdata`. \nThis process will require restarting your R session. \nDo you want to continue [Y/N]')
+  9 |   )
+ 10 | 
+ 11 |   continue <- tolower(readline(''))
+ 12 | 
+ 13 |   if (continue == 'y') {
+ 14 | 
+ 15 |     rlang::inform(
+ 16 |       message = c("For persistant log-in, please store your username and password inside your .REnviron file in the following form:",
+ 17 |                   i = "CBD_USER = YOUR_USER",
+ 18 |                   i = "CBD_PW = YOUR_PASS",
+ 19 |                   "Ensure that your username and password are NOT wrapped in quotations. Once you have set your credentials inside the file, please type any number into the console."),
+ 20 |       use_cli_format = TRUE
+ 21 |     )
+ 22 | 
+ 23 |     rlang::inform(
+ 24 |       message = c(cli::cli_text("Do not forget to {.emph SAVE} the file.")),
+ 25 |       use_cli_format = TRUE
+ 26 |     )
+ 27 | 
+ 28 |     # open r.environ file
+ 29 |     usethis::edit_r_environ()
+ 30 | 
+ 31 |     Sys.sleep(8)
+ 32 | 
+ 33 |     rlang::inform(
+ 34 |       message = c(cli::cli_text('{.emph Remember to type any number into the console once you have saved the file!}')),
+ 35 |       use_cli_format = TRUE
+ 36 |     )
+ 37 | 
+ 38 |     finished <- readline('')
+ 39 | 
+ 40 |     if (!is.na(as.numeric(finished))) {
+ 41 | 
+ 42 |       rlang::inform(
+ 43 |         message = c('Did you save your .Renviron file and ensure that your username and password are formated as instructed above [Y/N]'),
+ 44 |         use_cli_format = TRUE
+ 45 |       )
+ 46 | 
+ 47 |       saved <- tolower(readline(''))
+ 48 | 
+ 49 |       if (saved == 'y') {
+ 50 | 
+ 51 |         cli::cli_div(theme = list(span.emph = list(color = "red")))
+ 52 | 
+ 53 |         rlang::inform(
+ 54 |           message = c(cli::cli_text('{.emph Your R session will now restart. You will now be able to log-in with `cbd_login`.}')),
+ 55 |           use_cli_format = TRUE
+ 56 |         )
+ 57 | 
+ 58 |         Sys.sleep(5)
+ 59 | 
+ 60 |         # restart session
+ 61 |         .rs.restartR()
+ 62 | 
+ 63 |       }
+ 64 | 
+ 65 |     }
+ 66 | 
+ 67 |   }
+ 68 | 
+ 69 | }
+ 70 | 
+ 71 | # function to get user parameters as a list for `httr`
+ 72 | get_args <- function(...) {
+ 73 | 
+ 74 |   args <- rlang::list2(...)
+ 75 | 
+ 76 |   # if no arguments are included, pass return_all as TRUE
+ 77 |   if(length(args) == 0) {
+ 78 | 
+ 79 |     args <- append(args, list(return_all = TRUE))
+ 80 | 
+ 81 |   }
+ 82 | 
+ 83 |   return(args)
+ 84 | 
+ 85 | }
+ 86 | 
+ 87 | # build expression string from arguments
+ 88 | build_expressions <- function(data, ...) {
+ 89 | 
+ 90 |   args <- cbbdata:::get_args(...)
+ 91 | 
+ 92 |   # get valid arguments
+ 93 |   valid <- args[names(args) %in% colnames(data)]
+ 94 | 
+ 95 |   # build expressions
+ 96 |   expressions <- purrr:::imap(valid, ~  deparse(rlang::expr(!!(rlang::sym(.y)) ==  !!.x ) )) %>%
+ 97 |     purrr:::reduce(~ stringr:::str_c(.x, .y,  sep=" & ")) %>%
+ 98 |     parse(text = .) %>%
+ 99 |     magrittr::extract2(1)
+100 | 
+101 |   return(expressions)
+102 | 
+103 | }
+104 | 
+105 | check_key <- function() {
+106 |   # log-in user if they are not already logged in
+107 |   if (Sys.getenv('CBD_API_KEY') == '') {
+108 |     cbbdata::cbd_login()
+109 |   }
+110 | }
+111 | 
+112 | # build requested url
+113 | get_url <- function(base_url, ...) {
+114 | 
+115 |   # log-in user if they are not already logged in
+116 |   cbbdata:::check_key()
+117 | 
+118 |   parsed_url <- cbbdata:::get_args(..., key = Sys.getenv('CBD_API_KEY')) %>%
+119 |     purrr::pmap(list) %>%
+120 |     purrr::map_chr(~ httr::modify_url(base_url, query = .x))
+121 | 
+122 |   return(parsed_url)
+123 | 
+124 | }
+125 | 
+126 | # function to coerce list to data.table
+127 | to_dt <- function(data) {
+128 | 
+129 |   suppressWarnings({
+130 | 
+131 |       dt_table <- data.table::rbindlist(data)
+132 | 
+133 |       # convert date to date format if present in columns
+134 |       if ('date' %in% colnames(dt_table)) {
+135 | 
+136 |         dt_table <- dt_table[, date := fasttime::fastDate(date)]
+137 | 
+138 |       }
+139 | 
+140 |       return(dt_table)
+141 | 
+142 |   })
+143 | 
+144 | }
+145 | 
+146 | # function to download .parquet file from url
+147 | parquet_from_url <- function(url){
+148 |   rlang::check_installed("arrow")
+149 | 
+150 |   load <- try(curl::curl_fetch_memory(url), silent = TRUE)
+151 | 
+152 |   if (inherits(load, "try-error")) {
+153 |     cli::cli_warn("Failed to retrieve data from {.url {url}}")
+154 |     return(data.table::data.table())
+155 |   }
+156 | 
+157 |   content <- try(arrow::read_parquet(load$content), silent = TRUE)
+158 | 
+159 |   if (inherits(content, "try-error")) {
+160 |     cli::cli_warn("Failed to parse file with {.fun arrow::read_parquet()} from {.url {url}}")
+161 |     return(data.table::data.table())
+162 |   }
+163 | 
+164 |   data.table::setDT(content)
+165 |   return(content)
+166 | }
+167 | 
+168 | # function to perform url building and data retrieval
+169 | execute_endpoint <- function(base_url, ...) {
+170 | 
+171 |   parsed_url <- cbbdata:::get_url(base_url = base_url, ...)
+172 | 
+173 |   resp <- httr2::request(parsed_url) %>% httr2::req_perform()
+174 | 
+175 |   data <- resp %>% httr2::resp_body_json() %>% cbbdata:::to_dt()
+176 | 
+177 |   return(data)
+178 | 
+179 | }
+180 | 
+181 | # download parquet file from API call
+182 | get_cbd_file <- function(base_url, ...) {
+183 | 
+184 |   parsed_url <- cbbdata:::get_url(base_url = base_url, ...)
+185 | 
+186 |   data <- cbbdata:::parquet_from_url(parsed_url)
+187 | 
+188 |   return(data)
+189 | 
+190 | }
+191 | 
+192 | # attribute to luke benz for ncaahoopR
+193 | benz_attr <- function () {
+194 |     rlang::inform(message = c("PBP logs are provided by `ncaahoopR` and Luke Benz.\nHis package can be downloaded with:",
+195 |                               i = 'devtools::install_github("lbenz730/ncaahoopR")'),
+196 |                   .frequency = "once", .frequency_id = "benz_attr")
+197 | }
+198 | 
+199 | # validate input function
+200 | validate_input <- function(input, valid_values, message) {
+201 |   if (!(input %in% valid_values)) cli_abort(message)
+202 | }
+203 | 
+204 | # function to generate url for trank factors
+205 | generate_trank_factors_url <- function(year, q, v, t, top, start=NULL, end=NULL, conf=NULL) {
+206 | 
+207 |   parsed_url <- httr::modify_url(
+208 |     url = "https://barttorvik.com/trank.php",
+209 |     query = list(
+210 |       year = year,
+211 |       revquad = 0,
+212 |       quad = q,
+213 |       venue = v,
+214 |       type = t,
+215 |       top = top,
+216 |       begin = start,
+217 |       end = end,
+218 |       conyes = conf,
+219 |       csv = 1
+220 |     )
+221 |   )
+222 | 
+223 |   return(parsed_url)
+224 | }
+225 | 
+226 | 
+
+
+--------------------------------------------------------------------------------
+/README.Rmd:
+--------------------------------------------------------------------------------
+  1 | ---
+  2 | output: github_document
+  3 | ---
+  4 | 
+  5 | <!-- README.md is generated from README.Rmd. Please edit that file -->
+  6 | 
+  7 | ```{r, include = FALSE}
+  8 | knitr::opts_chunk$set(
+  9 |   collapse = TRUE,
+ 10 |   comment = "#>",
+ 11 |   fig.path = "man/figures/README-",
+ 12 |   out.width = "75%"
+ 13 | )
+ 14 | library(tidyverse)
+ 15 | ```
+ 16 | 
+ 17 | # CBBData, Your Gateway to In-Depth College Basketball Insights
+ 18 | 
+ 19 | <!-- badges: start -->
+ 20 | <!-- badges: end -->
+ 21 | 
+ 22 | Getting reliable, up-to-date college basketball data shouldn't be a hassle. With `cbbdata`, it isn't. This package makes it straightforward to access a wide range of stats with minimal effort.
+ 23 | 
+ 24 | **Easy Access:** `cbbdata` simplifies the process of fetching college basketball statistics. No more scraping or searching through multiple sources: just clean, easy access to the data you need.
+ 25 | 
+ 26 | **Fast and Accurate:** Built with Flask and Python, `cbbdata` uses SQL queries and direct file transfers to ensure you get accurate and current data quickly. Our database is updated every 15 minutes during the season.
+ 27 | 
+ 28 | **Comprehensive Data:** Whether you need player stats, team analytics, game results, or advanced metrics, `cbbdata` has you covered with nearly 30 endpoints.
+ 29 | 
+ 30 | ## Installation
+ 31 | 
+ 32 | You can install the development version of `cbbdata` from GitHub with:
+ 33 | 
+ 34 | ``` r
+ 35 | # install.packages("devtools")
+ 36 | devtools::install_github("andreweatherman/cbbdata")
+ 37 | ```
+ 38 | 
+ 39 | ## Registering for an API key
+ 40 | 
+ 41 | An API key is free and easy to obtain by using the official `cbbdata` R package. To register, simply pass a username and password to the `cbd_create_account` endpoint. Your API key will be emailed to you – make sure to check your spam folder -- but you need not manually store your API key anywhere. The preferred way to access your account is with your username and password.
+ 42 | 
+ 43 | *Note: If you want to access KenPom data, your CBBData account email must match your KenPom account email*
+ 44 | 
+ 45 | ```{r register, eval = FALSE}
+ 46 | # to register
+ 47 | cbbdata::cbd_create_account(username = 'xxx', email = 'xxx', password = 'xxx', confirm_password = 'xxx')
+ 48 | ```
+ 49 | 
+ 50 | ## Obtaining Your Key
+ 51 | 
+ 52 | After registering, there are two ways to obtain your key using the `cbbdata` R package.
+ 53 | 
+ 54 | ### By-Session Log-In:
+ 55 | 
+ 56 | To obtain your key for use in your current R session, you can pass your username and password to the `cbd_login` function. This will retrieve your key and store it as a session variable. If you restart or leave your R session, you will need to log-in again.
+ 57 | 
+ 58 | ```{r one_off_login, eval = FALSE}
+ 59 | # per-session log-in
+ 60 | cbbdata::cbd_login(username = 'xxx', password = 'xxx')
+ 61 | ```
+ 62 | 
+ 63 | ### Persistent Log-In (Preferred):
+ 64 | 
+ 65 | The recommended way to interact with the `CBBData` API is to store your username (`CBD_USER`) and password (`CBD_PW`) inside the .Renviron file. If you are unsure on how to do this, the `cbd_login` function will walk you through the process. Please note that this *will* require restarting your R session.
+ 66 | 
+ 67 | ```{r persistent_login, eval = FALSE}
+ 68 | # persistent log-in
+ 69 | cbbdata::cbd_login()
+ 70 | ```
+ 71 | 
+ 72 | If your API key is not stored as a session variable, `cbbdata` functions will grab your credentials from the .Renviron file and automatically log you in. With this method, you will not have to log-in again.
+ 73 | 
+ 74 | ## Available Data
+ 75 | 
+ 76 | `cbbdata` provides broad access to leading college basketball resources. `cbbdata` is continuously growing and the available data includes:
+ 77 | 
+ 78 | ### Barttorvik:
+ 79 | 
+ 80 | Developer [Andrew Weatherman](https://twitter.com/andreweatherman) wrote the popular `toRvik` R package. `cbbdata` replaces `toRvik` and brings with it a rich collection of Barttorvik data.
+ 81 | 
+ 82 | #### Metric Ratings:
+ 83 | -   Year-end ratings (`cbd_torvik_ratings`)
+ 84 | -   Day-by-day ratings (`cbd_torvik_ratings_archive`)
+ 85 | -   Team four factor splits (`cbd_torvik_team_factors`)
+ 86 | 
+ 87 | E.g., if you want to see what the no-bias T-Rank top 10 looks like:
+ 88 | ```{r, message=FALSE, warning=FALSE}
+ 89 | cbbdata::cbd_torvik_team_factors(year = 2024, no_bias = TRUE) %>%
+ 90 |   dplyr::slice(1:10) %>%
+ 91 |   dplyr::select(team, barthag, adj_o, adj_d)
+ 92 | ```
+ 93 | 
+ 94 | #### Player Data:
+ 95 | -   Individual game logs (`cbd_torvik_player_game`)
+ 96 | -   Season averages (`cbd_torvik_player_season`)
+ 97 | -   Season splits (`cbd_torvik_player_split`)
+ 98 | 
+ 99 | E.g., if you want to see which ACC player averages the most points at home:
+100 | ```{r, message=FALSE, warning=FALSE}
+101 | cbbdata::cbd_torvik_player_split(year = 2024, conf = 'ACC', split = 'location') %>%
+102 |   dplyr::filter(games >= 10) %>%
+103 |   dplyr::slice_max(pts, n = 1) %>%
+104 |   dplyr::select(team, player, pts, games)
+105 | ```
+106 | 
+107 | #### Team + Conference Data:
+108 | -   Team stats splits (`cbd_torvik_team_split`)
+109 | -   Team histories (`cbd_torvik_team_history`)
+110 | -   Conference four factor splits (`cbd_torvik_conf_factors`)
+111 | 
+112 | E.g., if you want to see which conferences shoot the best at home against top 100 teams:
+113 | ```{r, message=FALSE, warning=FALSE}
+114 | cbbdata::cbd_torvik_conf_factors(2024, venue = 'home', top = 100) %>%
+115 |   dplyr::filter(games >= 5) %>%
+116 |   dplyr::slice_max(efg, n = 5) %>%
+117 |   dplyr::select(conf, games, efg)
+118 | ```
+119 | 
+120 | #### Game Data:
+121 | -   Individual game box (`cbd_torvik_game_box`)
+122 | -   Individual game four factors (`cbd_torvik_game_factors`)
+123 | -   Individual game stats (box + factors) (`cbd_torvik_game_stats`)
+124 | -   Season schedule (`cbd_torvik_season_schedule`)
+125 | 
+126 | E.g., if you want to track how Duke's offense has performed this season:
+127 | ```{r, message=FALSE, warning=FALSE}
+128 | cbbdata::cbd_torvik_game_factors(year = 2024, team = 'Duke') %>%
+129 |   ggplot2::ggplot(aes(date, adj_o)) +
+130 |   ggplot2::geom_line() +
+131 |   ggplot2::geom_point(aes(color = result), size = 3) +
+132 |   ggplot2::scale_color_manual(values = c('darkred', 'darkgreen'), guide = NULL) +
+133 |   ggplot2::theme_minimal()
+134 | ```
+135 | 
+136 | #### Predictions
+137 | -   Individual game predictions (`cbd_torvik_game_prediction`)
+138 | -   Team season predictions (`cbd_torvik_season_prediction`)
+139 | -   Team season simulations (`cbd_torvik_season_simulation`)
+140 | 
+141 | E.g., if you want to run 10,000 simulations of Duke's season with their performance as of today:
+142 | ```{r, message=FALSE, warning=FALSE}
+143 | # no date -> defaults to today
+144 | cbbdata::cbd_torvik_season_simulation('Duke', 2024) %>%
+145 |   ggplot2::ggplot(aes(wins, probability)) +
+146 |   ggplot2::geom_col() +
+147 |   ggplot2::scale_y_continuous(labels = scales::label_percent())
+148 | ```
+149 | 
+150 | #### Tournament Results + Resumes
+151 | -   Daily NET rankings and quadrant records (`cbd_torvik_current_resume`)
+152 | -   Historical NET rankings and per-day metrics (`cbd_net_archive`)
+153 | -   Tournament performance (`cbd_torvik_ncaa_results`)
+154 | -   Tournament "committee sheets" (`cbd_torvik_ncaa_sheets`)
+155 | -   Resume database (`cbd_torvik_resume_database`)
+156 | -   Similar team tournament resumes (`cbd_torvik_similar_resumes`)
+157 | 
+158 | E.g., if you want to pull the five teams with the most Q1 NET wins:
+159 | ```{r, message=FALSE, warning=FALSE}
+160 | cbbdata::cbd_torvik_current_resume() %>%
+161 |   dplyr::mutate(q1_wins = readr::parse_number(quad1)) %>%
+162 |   dplyr::slice_max(q1_wins, n = 5) %>%
+163 |   dplyr::select(team, conf, q1_wins, net)
+164 | ```
+165 | 
+166 | ### KenPom
+167 | 
+168 | To access KenPom data, you must have an active KenPom subscription and your CBBData account email must match your KenPom account email; this exists to curb account sharing. To activate your account, pass your **KenPom** account password through the `cbd_kenpom_authorization` function. The CBBData API will then confirm your account is active and log your expiration date. You will only be asked to re-authorize on that date.
+169 | 
+170 | ```{r kenpom, eval = FALSE}
+171 | # persistent log-in
+172 | cbbdata::cbd_kenpom_authorization(password = 'xxx')
+173 | ```
+174 | 
+175 | #### Metric Ratings: 
+176 | - Year-end ratings (`cbd_kenpom_ratings`)
+177 | - Day-by-day ratings (`cbd_kenpom_ratings_archive`)
+178 | 
+179 | 
+
+
+--------------------------------------------------------------------------------
+/README.md:
+--------------------------------------------------------------------------------
+  1 | 
+  2 | <!-- README.md is generated from README.Rmd. Please edit that file -->
+  3 | 
+  4 | # CBBData, Your Gateway to In-Depth College Basketball Insights
+  5 | 
+  6 | <!-- badges: start -->
+  7 | <!-- badges: end -->
+  8 | 
+  9 | Getting reliable, up-to-date college basketball data shouldn’t be a
+ 10 | hassle. With `cbbdata`, it isn’t. This package makes it straightforward
+ 11 | to access a wide range of stats with minimal effort.
+ 12 | 
+ 13 | **Easy Access:** `cbbdata` simplifies the process of fetching college
+ 14 | basketball statistics. No more scraping or searching through multiple
+ 15 | sources: just clean, easy access to the data you need.
+ 16 | 
+ 17 | **Fast and Accurate:** Built with Flask and Python, `cbbdata` uses SQL
+ 18 | queries and direct file transfers to ensure you get accurate and current
+ 19 | data quickly. Our database is updated every 15 minutes during the
+ 20 | season.
+ 21 | 
+ 22 | **Comprehensive Data:** Whether you need player stats, team analytics,
+ 23 | game results, or advanced metrics, `cbbdata` has you covered with nearly
+ 24 | 30 endpoints.
+ 25 | 
+ 26 | ## Installation
+ 27 | 
+ 28 | You can install the development version of `cbbdata` from GitHub with:
+ 29 | 
+ 30 | ``` r
+ 31 | # install.packages("devtools")
+ 32 | devtools::install_github("andreweatherman/cbbdata")
+ 33 | ```
+ 34 | 
+ 35 | ## Registering for an API key
+ 36 | 
+ 37 | An API key is free and easy to obtain by using the official `cbbdata` R
+ 38 | package. To register, simply pass a username and password to the
+ 39 | `cbd_create_account` endpoint. Your API key will be emailed to you –
+ 40 | make sure to check your spam folder – but you need not manually store
+ 41 | your API key anywhere. The preferred way to access your account is with
+ 42 | your username and password.
+ 43 | 
+ 44 | *Note: If you want to access KenPom data, your CBBData account email
+ 45 | must match your KenPom account email*
+ 46 | 
+ 47 | ``` r
+ 48 | # to register
+ 49 | cbbdata::cbd_create_account(username = 'xxx', email = 'xxx', password = 'xxx', confirm_password = 'xxx')
+ 50 | ```
+ 51 | 
+ 52 | ## Obtaining Your Key
+ 53 | 
+ 54 | After registering, there are two ways to obtain your key using the
+ 55 | `cbbdata` R package.
+ 56 | 
+ 57 | ### By-Session Log-In:
+ 58 | 
+ 59 | To obtain your key for use in your current R session, you can pass your
+ 60 | username and password to the `cbd_login` function. This will retrieve
+ 61 | your key and store it as a session variable. If you restart or leave
+ 62 | your R session, you will need to log-in again.
+ 63 | 
+ 64 | ``` r
+ 65 | # per-session log-in
+ 66 | cbbdata::cbd_login(username = 'xxx', password = 'xxx')
+ 67 | ```
+ 68 | 
+ 69 | ### Persistent Log-In (Preferred):
+ 70 | 
+ 71 | The recommended way to interact with the `CBBData` API is to store your
+ 72 | username (`CBD_USER`) and password (`CBD_PW`) inside the .Renviron file.
+ 73 | If you are unsure on how to do this, the `cbd_login` function will walk
+ 74 | you through the process. Please note that this *will* require restarting
+ 75 | your R session.
+ 76 | 
+ 77 | ``` r
+ 78 | # persistent log-in
+ 79 | cbbdata::cbd_login()
+ 80 | ```
+ 81 | 
+ 82 | If your API key is not stored as a session variable, `cbbdata` functions
+ 83 | will grab your credentials from the .Renviron file and automatically log
+ 84 | you in. With this method, you will not have to log-in again.
+ 85 | 
+ 86 | ## Available Data
+ 87 | 
+ 88 | `cbbdata` provides broad access to leading college basketball resources.
+ 89 | `cbbdata` is continuously growing and the available data includes:
+ 90 | 
+ 91 | ### Barttorvik:
+ 92 | 
+ 93 | Developer [Andrew Weatherman](https://twitter.com/andreweatherman) wrote
+ 94 | the popular `toRvik` R package. `cbbdata` replaces `toRvik` and brings
+ 95 | with it a rich collection of Barttorvik data.
+ 96 | 
+ 97 | #### Metric Ratings:
+ 98 | 
+ 99 | - Year-end ratings (`cbd_torvik_ratings`)
+100 | - Day-by-day ratings (`cbd_torvik_ratings_archive`)
+101 | - Team four factor splits (`cbd_torvik_team_factors`)
+102 | 
+103 | E.g., if you want to see what the no-bias T-Rank top 10 looks like:
+104 | 
+105 | ``` r
+106 | cbbdata::cbd_torvik_team_factors(year = 2024, no_bias = TRUE) %>%
+107 |   dplyr::slice(1:10) %>%
+108 |   dplyr::select(team, barthag, adj_o, adj_d)
+109 | #> # A tibble: 10 × 4
+110 | #>    team           barthag adj_o adj_d
+111 | #>    <chr>            <dbl> <dbl> <dbl>
+112 | #>  1 Houston          0.978  119.  85.7
+113 | #>  2 Connecticut      0.977  127.  92.0
+114 | #>  3 Purdue           0.967  126.  93.8
+115 | #>  4 Auburn           0.953  120.  92.6
+116 | #>  5 Arizona          0.952  121.  93.0
+117 | #>  6 Iowa St.         0.950  114.  88.0
+118 | #>  7 Tennessee        0.945  116.  90.5
+119 | #>  8 North Carolina   0.937  119.  93.9
+120 | #>  9 Duke             0.935  121.  95.7
+121 | #> 10 Marquette        0.928  118.  94.4
+122 | ```
+123 | 
+124 | #### Player Data:
+125 | 
+126 | - Individual game logs (`cbd_torvik_player_game`)
+127 | - Season averages (`cbd_torvik_player_season`)
+128 | - Season splits (`cbd_torvik_player_split`)
+129 | 
+130 | E.g., if you want to see which ACC player averages the most points at
+131 | home:
+132 | 
+133 | ``` r
+134 | cbbdata::cbd_torvik_player_split(year = 2024, conf = 'ACC', split = 'location') %>%
+135 |   dplyr::filter(games >= 10) %>%
+136 |   dplyr::slice_max(pts, n = 1) %>%
+137 |   dplyr::select(team, player, pts, games)
+138 | #>              team   player   pts games
+139 | #> 1: North Carolina RJ Davis 22.75    12
+140 | ```
+141 | 
+142 | #### Team + Conference Data:
+143 | 
+144 | - Team stats splits (`cbd_torvik_team_split`)
+145 | - Team histories (`cbd_torvik_team_history`)
+146 | - Conference four factor splits (`cbd_torvik_conf_factors`)
+147 | 
+148 | E.g., if you want to see which conferences shoot the best at home
+149 | against top 100 teams:
+150 | 
+151 | ``` r
+152 | cbbdata::cbd_torvik_conf_factors(2024, venue = 'home', top = 100) %>%
+153 |   dplyr::filter(games >= 5) %>%
+154 |   dplyr::slice_max(efg, n = 5) %>%
+155 |   dplyr::select(conf, games, efg)
+156 | #> # A tibble: 6 × 3
+157 | #>   conf  games   efg
+158 | #>   <chr> <dbl> <dbl>
+159 | #> 1 P12      78  52.8
+160 | #> 2 B10     125  51.6
+161 | #> 3 B12     121  51.3
+162 | #> 4 MWC      70  51.2
+163 | #> 5 BE      108  51.1
+164 | #> 6 ACC     112  51.1
+165 | ```
+166 | 
+167 | #### Game Data:
+168 | 
+169 | - Individual game box (`cbd_torvik_game_box`)
+170 | - Individual game four factors (`cbd_torvik_game_factors`)
+171 | - Individual game stats (box + factors) (`cbd_torvik_game_stats`)
+172 | - Season schedule (`cbd_torvik_season_schedule`)
+173 | 
+174 | E.g., if you want to track how Duke’s offense has performed this season:
+175 | 
+176 | ``` r
+177 | cbbdata::cbd_torvik_game_factors(year = 2024, team = 'Duke') %>%
+178 |   ggplot2::ggplot(aes(date, adj_o)) +
+179 |   ggplot2::geom_line() +
+180 |   ggplot2::geom_point(aes(color = result), size = 3) +
+181 |   ggplot2::scale_color_manual(values = c('darkred', 'darkgreen'), guide = NULL) +
+182 |   ggplot2::theme_minimal()
+183 | ```
+184 | 
+185 | <img src="man/figures/README-unnamed-chunk-5-1.png" width="75%" />
+186 | 
+187 | #### Predictions
+188 | 
+189 | - Individual game predictions (`cbd_torvik_game_prediction`)
+190 | - Team season predictions (`cbd_torvik_season_prediction`)
+191 | - Team season simulations (`cbd_torvik_season_simulation`)
+192 | 
+193 | E.g., if you want to run 10,000 simulations of Duke’s season with their
+194 | performance as of today:
+195 | 
+196 | ``` r
+197 | # no date -> defaults to today
+198 | cbbdata::cbd_torvik_season_simulation('Duke', 2024) %>%
+199 |   ggplot2::ggplot(aes(wins, probability)) +
+200 |   ggplot2::geom_col() +
+201 |   ggplot2::scale_y_continuous(labels = scales::label_percent())
+202 | ```
+203 | 
+204 | <img src="man/figures/README-unnamed-chunk-6-1.png" width="75%" />
+205 | 
+206 | #### Tournament Results + Resumes
+207 | 
+208 | - Daily NET rankings and quadrant records (`cbd_torvik_current_resume`)
+209 | - Historical NET rankings and per-day metrics (`cbd_net_archive`)
+210 | - Tournament performance (`cbd_torvik_ncaa_results`)
+211 | - Tournament “committee sheets” (`cbd_torvik_ncaa_sheets`)
+212 | - Resume database (`cbd_torvik_resume_database`)
+213 | - Similar team tournament resumes (`cbd_torvik_similar_resumes`)
+214 | 
+215 | E.g., if you want to pull the five teams with the most Q1 NET wins:
+216 | 
+217 | ``` r
+218 | cbbdata::cbd_torvik_current_resume() %>%
+219 |   dplyr::mutate(q1_wins = readr::parse_number(quad1)) %>%
+220 |   dplyr::slice_max(q1_wins, n = 5) %>%
+221 |   dplyr::select(team, conf, q1_wins, net)
+222 | #> # A tibble: 5 × 4
+223 | #>   team        conf  q1_wins   net
+224 | #>   <chr>       <chr>   <dbl> <int>
+225 | #> 1 Connecticut BE         19    12
+226 | #> 2 Purdue      B10        18    16
+227 | #> 3 Houston     B12        17     1
+228 | #> 4 Tennessee   SEC        14     5
+229 | #> 5 Texas A&M   SEC        13    21
+230 | ```
+231 | 
+232 | ### KenPom
+233 | 
+234 | To access KenPom data, you must have an active KenPom subscription and
+235 | your CBBData account email must match your KenPom account email; this
+236 | exists to curb account sharing. To activate your account, pass your
+237 | **KenPom** account password through the `cbd_kenpom_authorization`
+238 | function. The CBBData API will then confirm your account is active and
+239 | log your expiration date. You will only be asked to re-authorize on that
+240 | date.
+241 | 
+242 | ``` r
+243 | # persistent log-in
+244 | cbbdata::cbd_kenpom_authorization(password = 'xxx')
+245 | ```
+246 | 
+247 | #### Metric Ratings:
+248 | 
+249 | - Year-end ratings (`cbd_kenpom_ratings`)
+250 | - Day-by-day ratings (`cbd_kenpom_ratings_archive`)
+251 | 
+
+
+--------------------------------------------------------------------------------
+/_pkgdown.yml:
+--------------------------------------------------------------------------------
+ 1 | url: https://andreweatherman.github.io/cbbdata/
+ 2 | template:
+ 3 |   bootstrap: 5
+ 4 |   theme: breeze-light
+ 5 |   bslib:
+ 6 |     base_font:
+ 7 |       google: Jost
+ 8 |     heading_font:
+ 9 |       google: Oswald
+10 |     code_font:
+11 |       google: JetBrains Mono
+12 |   twitter:
+13 |     creator: '@andreweatherman'
+14 |     card: summary_large_image
+15 | navbar:
+16 |   structure:
+17 |     left:
+18 |     - reference
+19 |     - articles
+20 |     - news
+21 |     right:
+22 |     - search
+23 |     - github
+24 | home:
+25 |   title: CBBData R Package
+26 |   links:
+27 |   - text: Andrew's Twitter
+28 |     href: https://twitter.com/andreweatherman
+29 |     target: _blank
+30 |   - text: cbbplotR Package
+31 |     href: https://cbbplotr.aweatherman.com/
+32 |     target: _blank
+33 |   - text: Andrew's Personal Site
+34 |     href: https://www.aweatherman.com/
+35 |     target: _blank
+36 |   - text: Andrew's Viz Site
+37 |     href: https://www.viz.aweatherman.com/
+38 |     target: _blank
+39 | reference:
+40 | - title: Metric Ratings
+41 |   desc: Functions for grabbing metric ratings from various sources
+42 |   contents:
+43 |   - cbd_torvik_ratings
+44 |   - cbd_torvik_ratings_archive
+45 |   - cbd_torvik_team_factors
+46 |   - cbd_kenpom_ratings
+47 |   - cbd_kenpom_ratings_archive
+48 |   - cbd_bpi_ratings
+49 |   - cbd_all_metrics
+50 |   - cbd_net_archive
+51 |   - cbd_ap_rankings
+52 | - title: Player Data
+53 |   desc: Functions for grabbing player-level data
+54 |   contents:
+55 |   - cbd_torvik_player_game
+56 |   - cbd_torvik_player_season
+57 |   - cbd_torvik_player_split
+58 | - title: Team + Conference Data
+59 |   desc: Functions for grabbing team- and conference-level data
+60 |   contents:
+61 |   - cbd_torvik_team_split
+62 |   - cbd_torvik_team_history
+63 |   - cbd_torvik_conf_factors
+64 | - title: Game Data
+65 |   desc: Functions for grabbing game-level data
+66 |   contents:
+67 |   - cbd_torvik_game_box
+68 |   - cbd_torvik_game_factors
+69 |   - cbd_torvik_game_stats
+70 |   - cbd_torvik_season_schedule
+71 |   - cbd_torvik_team_schedule
+72 |   - cbd_add_net_quad
+73 | - title: Predictions
+74 |   desc: Functions for running T-Rank predictions and Monte Carlo simulations
+75 |   contents:
+76 |   - cbd_torvik_game_prediction
+77 |   - cbd_torvik_season_prediction
+78 |   - cbd_torvik_season_simulation
+79 | - title: Tournament Results + Resumes
+80 |   desc: Functions for grabbing historical tournament performance and team sheets
+81 |   contents:
+82 |   - cbd_torvik_current_resume
+83 |   - cbd_torvik_ncaa_results
+84 |   - cbd_torvik_ncaa_sheets
+85 |   - cbd_torvik_resume_database
+86 |   - cbd_torvik_similar_resumes
+87 | - title: Other
+88 |   contents:
+89 |   - cbd_match_teams
+90 |   - cbd_create_account
+91 |   - cbd_login
+92 |   - cbd_kenpom_authorization
+93 |   - cbd_teams
+94 | 
+95 | 
+
+
+--------------------------------------------------------------------------------
+/cbbdata.Rproj:
+--------------------------------------------------------------------------------
+ 1 | Version: 1.0
+ 2 | 
+ 3 | RestoreWorkspace: Default
+ 4 | SaveWorkspace: Default
+ 5 | AlwaysSaveHistory: Default
+ 6 | 
+ 7 | EnableCodeIndexing: Yes
+ 8 | UseSpacesForTab: Yes
+ 9 | NumSpacesForTab: 2
+10 | Encoding: UTF-8
+11 | 
+12 | RnwWeave: Sweave
+13 | LaTeX: pdfLaTeX
+14 | 
+15 | AutoAppendNewline: Yes
+16 | StripTrailingWhitespace: Yes
+17 | 
+18 | BuildType: Package
+19 | PackageUseDevtools: Yes
+20 | PackageInstallArgs: --no-multiarch --with-keep.source
+21 | 
+
+
+--------------------------------------------------------------------------------
+/data/dictionary_kenpom_ratings.csv:
+--------------------------------------------------------------------------------
+ 1 | field,data_type,description
+ 2 | year,numeric,Year
+ 3 | rk,numeric,KenPom rank
+ 4 | team,character,Team
+ 5 | conf,character,Conference
+ 6 | w_l,character,Record
+ 7 | adj_em,numeric,Adjusted efficiency margin (projected margin vs. average team on neutral court)
+ 8 | adj_o,numeric,Adjusted offense (points per 100 possessions)
+ 9 | adj_o_rk,numeric,Adjusted offense rank
+10 | adj_d,numeric,Adjusted defense (points allowed per 100 possessions)
+11 | adj_d_rk,numeric,Adjusted defense rank
+12 | adj_t,numeric,Adjusted tempo (possessions per game)
+13 | adj_t_rk,numeric,Adjusted tempo rank
+14 | luck,numeric,"""Luck"" rating"
+15 | luck_rk,numeric,"""Luck"" rank"
+16 | sos_adj_em,numeric,Adj. EM of opppnents (SOS)
+17 | sos_adj_em_rk,numeric,KenPom rank of opponents (SOS)
+18 | sos_opp_o,numeric,Adjusted offense of opponents (SOS)
+19 | sos_opp_o_rk,numeric,Adjusted offense rank of opponents (SOS)
+20 | sos_opp_d,numeric,Adjusted defense of opponents (SOS)
+21 | sos_opp_d_rk,numeric,Adjusted defense rank of opponents (SOS)
+22 | ncsos_adj_em,numeric,Adj. EM of non-conf. opponents (SOS)
+23 | ncsos_adj_em_rk,numeric,Adj. EM rank of non-conf. opponents (SOS)
+24 | ncaa_seed,numeric,NCAA seed
+
+
+--------------------------------------------------------------------------------
+/data/dictionary_torvik_conf_factors.csv:
+--------------------------------------------------------------------------------
+ 1 | field,data_type,description
+ 2 | conf,character,Conference
+ 3 | games,numeric,Games played
+ 4 | wins,numeric,Wins
+ 5 | losses,numeric,Losses
+ 6 | adj_t,numeric,Adjusted tempo (possessions per game)
+ 7 | adj_o,numeric,Adjusted offense (points scored per 100 possessions)
+ 8 | adj_d,numeric,Adjusted defense (points allowed per 100 possessions)
+ 9 | barthag,numeric,Barthag rating (prob. of beating average team on neutral court)
+10 | efg,numeric,Effective field goal percentage
+11 | def_efg,numeric,Opponent effective field goal percentage
+12 | ftr,numeric,Free throw rate
+13 | def_ftr,numeric,Opponent free throw rate
+14 | oreb_rate,numeric,Offensive rebound rate
+15 | dreb_rate,numeric,Opponent offensive rebound rate
+16 | tov_rate,numeric,Turnover rate
+17 | def_tov_rate,numeric,Opponent turnover rate
+18 | two_pt_pct,numeric,Two point percentage
+19 | three_pt_pct,numeric,Three point percentage
+20 | ft_pct,numeric,Free throw percentage
+21 | def_two_pt_pct,numeric,Opponent two point percentage
+22 | def_three_pt_pct,numeric,Opponent three point percentage
+23 | def_ft_pct,numeric,Opponent free throw percentage
+24 | three_fg_rate,numeric,3FG / 100 FGA
+25 | def_three_fg_rate,numeric,Opponent 3FG / 100 FGA
+26 | block_rate,numeric,Block rate
+27 | block_rate_allowed,numeric,Opponent block rate
+28 | assist_rate,numeric,Assist rate
+29 | def_assist_rate,numeric,Opponent assist rate
+30 | wab,numeric,Wins above/below bubble expectation
+31 | year,numeric,Year
+
+
+--------------------------------------------------------------------------------
+/data/dictionary_torvik_current_resume.csv:
+--------------------------------------------------------------------------------
+ 1 | field,data_type,description
+ 2 | seed,numeric,Projected NCAA seed
+ 3 | team,character,Team
+ 4 | conf,character,Conference
+ 5 | barthag,numeric,Barthag rating (prob. of beating average team on neutral court)
+ 6 | t_rank,integer,Barthag rank
+ 7 | net,integer,NCAA NET rank
+ 8 | elo,numeric,Elo rank (T-Rank)
+ 9 | resume,numeric,Resume rank (T-Rank)
+10 | wab_rk,numeric,Wins above/below bubble expectation rank
+11 | wab,numeric,Wins above/below bubble expectation
+12 | quad1,character,Quadrant 1 record (current)
+13 | quad2,character,Quadrant 2 record (current)
+14 | quad3,character,Quadrant 3 record (current)
+15 | quad4,character,Quadrant 4 record (current)
+16 | adj_o,numeric,Adjusted offense (points scored per 100 possessions)
+17 | adj_o_rk,integer,Adjusted offense rank
+18 | adj_d,numeric,Adjusted defense (points allowed per 100 possessions)
+19 | adj_d_rk,integer,Adjusted defense rank
+20 | adj_t,numeric,Adjusted tempo (possessions per game)
+21 | adj_t_rk,integer,Adjusted tempo rank
+
+
+--------------------------------------------------------------------------------
+/data/dictionary_torvik_game_box.csv:
+--------------------------------------------------------------------------------
+ 1 | field,data_type,description
+ 2 | game_id,character,Game ID
+ 3 | date,Date,Date
+ 4 | year,numeric,Year
+ 5 | type,character,Game type
+ 6 | location,character,Location
+ 7 | result,character,Game result
+ 8 | team,character,Team
+ 9 | conf,character,Conference
+10 | opp,character,Opponent
+11 | opp_conf,character,Opponent conference
+12 | min,numeric,Game minutes
+13 | pos,numeric,Game possessions
+14 | fgm,numeric,Field goals made
+15 | fga,numeric,Field goals attempted
+16 | fg_pct,numeric,Field goal percentage
+17 | tpm,numeric,Three pointers made
+18 | tpa,numeric,Three pointers attempted
+19 | tp_pct,numeric,Three point percentage
+20 | ftm,numeric,Free throws made
+21 | fta,numeric,Free throws attempted
+22 | ft_pct,numeric,Free throw percentage
+23 | oreb,numeric,Offensive rebounds
+24 | dreb,numeric,Defensive rebounds
+25 | reb,numeric,Rebounds
+26 | ast,numeric,Assists
+27 | stl,numeric,Steals
+28 | blk,numeric,Blocks
+29 | to,numeric,Turnovers
+30 | pf,numeric,Fouls
+31 | pts,numeric,Points scored
+32 | opp_fgm,numeric,Opponent field goals made
+33 | opp_fga,numeric,Opponent field goals attempted
+34 | opp_fg_pct,numeric,Opponent field goal percentage
+35 | opp_tpm,numeric,Opponen three pointers made
+36 | opp_tpa,numeric,Opponent three pointers attempted
+37 | opp_tp_pct,numeric,Opponent three point percentage
+38 | opp_ftm,numeric,Opponent free throws made
+39 | opp_fta,numeric,Opponent free throws attempted
+40 | opp_ft_pct,numeric,Opponent free throw percentage
+41 | opp_oreb,numeric,Opponent offensive rebounds
+42 | opp_dreb,numeric,Opponent defensive rebounds
+43 | opp_reb,numeric,Opponent rebounds
+44 | opp_ast,numeric,Opponent assists
+45 | opp_stl,numeric,Opponent steals
+46 | opp_blk,numeric,Opponent blocks
+47 | opp_to,numeric,Opponent turnovers
+48 | opp_pf,numeric,Opponent fouls
+49 | opp_pts,numeric,Opponent points scored
+
+
+--------------------------------------------------------------------------------
+/data/dictionary_torvik_game_factors.csv:
+--------------------------------------------------------------------------------
+ 1 | field,data_type,description
+ 2 | date,Date,Date
+ 3 | type,character,Game type
+ 4 | team,character,Team
+ 5 | conf,character,Conference
+ 6 | opp,character,Opponent
+ 7 | opp_conf,character,Opponent conference
+ 8 | loc,character,Game location
+ 9 | result,character,Game result
+10 | pts_scored,numeric,Points scored
+11 | pts_allowed,numeric,Points allowed
+12 | adj_o,numeric,Adjusted offensive rating (points scored per 100 possessions)
+13 | adj_d,numeric,Adjusted defensive rating (points allowed per 100 possessions)
+14 | off_ppp,numeric,Points per possession (unadjusted; raw)
+15 | off_efg,numeric,Effective fied goal percentage
+16 | off_to,numeric,Turnover rate
+17 | off_or,numeric,Offensive rebound rate
+18 | off_ftr,numeric,Free throw rate
+19 | def_ppp,numeric,Points allowed per possession (unadjusted; raw)
+20 | def_efg,numeric,Opponent effective field goal percentage
+21 | def_to,numeric,Opponent turnover rate
+22 | def_or,numeric,Opponent offensive rebound rate
+23 | def_ftr,numeric,Opponent free throw rate
+24 | game_score,numeric,Game score
+25 | season,numeric,Season
+26 | tempo,numeric,Game possessions
+27 | game_id,character,Game ID
+28 | coach,character,Coach (team)
+29 | opp_coach,character,Opponent coach
+30 | year,numeric,Year
+31 | location,character,Game location
+32 | avg_marg,numeric,Average margin
+
+
+--------------------------------------------------------------------------------
+/data/dictionary_torvik_game_stats.csv:
+--------------------------------------------------------------------------------
+ 1 | field,data_type,description
+ 2 | game_id,character,Game ID
+ 3 | date,Date,Date
+ 4 | year,numeric,Year
+ 5 | type,character,Game type
+ 6 | location,character,Game location
+ 7 | result,character,Result
+ 8 | team,character,Team
+ 9 | conf,character,Conference
+10 | opp,character,Opponent
+11 | opp_conf,character,Opponent conference
+12 | min,numeric,Game minutes
+13 | pos,numeric,Game possessions
+14 | fgm,numeric,Field goals made
+15 | fga,numeric,Field goals attempted
+16 | fg_pct,numeric,Field goal percentage
+17 | tpm,numeric,Three pointers made
+18 | tpa,numeric,Three pointers attempted
+19 | tp_pct,numeric,Three point percentage
+20 | ftm,numeric,Free throws made
+21 | fta,numeric,Free throws attempted
+22 | ft_pct,numeric,Free throw percentage
+23 | oreb,numeric,Offensive rebounds
+24 | dreb,numeric,Defensive rebounds
+25 | reb,numeric,Rebounds
+26 | ast,numeric,Assists
+27 | stl,numeric,Steals
+28 | blk,numeric,Blocks
+29 | to,numeric,Turnovers
+30 | pf,numeric,Fouls
+31 | pts,numeric,Points scored
+32 | opp_fgm,numeric,Opponent field goals made
+33 | opp_fga,numeric,Opponent field goals attempted
+34 | opp_fg_pct,numeric,Opponent field goal percentage
+35 | opp_tpm,numeric,Opponen three pointers made
+36 | opp_tpa,numeric,Opponent three pointers attempted
+37 | opp_tp_pct,numeric,Opponent three point percentage
+38 | opp_ftm,numeric,Opponent free throws made
+39 | opp_fta,numeric,Opponent free throws attempted
+40 | opp_ft_pct,numeric,Opponent free throw percentage
+41 | opp_oreb,numeric,Opponent offensive rebounds
+42 | opp_dreb,numeric,Opponent defensive rebounds
+43 | opp_reb,numeric,Opponent rebounds
+44 | opp_ast,numeric,Opponent assists
+45 | opp_stl,numeric,Opponent steals
+46 | opp_blk,numeric,Opponent blocks
+47 | opp_to,numeric,Opponent turnovers
+48 | opp_pf,numeric,Opponent fouls
+49 | opp_pts,numeric,Opponent points scored
+50 | loc,character,Game location
+51 | pts_scored,numeric,Points scored
+52 | pts_allowed,numeric,Points allowed
+53 | adj_o,numeric,Adjusted offensive rating (points scored per 100 possessions)
+54 | adj_d,numeric,Adjusted defensive rating (points allowed per 100 possessions)
+55 | off_ppp,numeric,Points per possession (unadjusted; raw)
+56 | off_efg,numeric,Effective fied goal percentage
+57 | off_to,numeric,Turnover rate
+58 | off_or,numeric,Offensive rebound rate
+59 | off_ftr,numeric,Free throw rate
+60 | def_ppp,numeric,Points allowed per possession (unadjusted; raw)
+61 | def_efg,numeric,Opponent effective field goal percentage
+62 | def_to,numeric,Opponent turnover rate
+63 | def_or,numeric,Opponent offensive rebound rate
+64 | def_ftr,numeric,Opponent free throw rate
+65 | game_score,numeric,Game score
+66 | tempo,numeric,Possessions
+67 | coach,character,Coach
+68 | opp_coach,character,Opponent coach
+69 | avg_marg,numeric,Average margin
+
+
+--------------------------------------------------------------------------------
+/data/dictionary_torvik_ncaa_results.csv:
+--------------------------------------------------------------------------------
+ 1 | field,data_type,description
+ 2 | rk,numeric,Rank (ordered by PAKE)
+ 3 | team,character,Team
+ 4 | pake,numeric,Performance against KenPom expectation
+ 5 | pase,numeric,Performance against seed expectation
+ 6 | wins,numeric,Wins
+ 7 | loss,numeric,Losses
+ 8 | w_percent,numeric,Win percentage
+ 9 | r64,numeric,Round of 64 appearances
+10 | r32,numeric,Round of 32 appearances
+11 | s16,numeric,Sweet 16 appearances
+12 | e8,numeric,Elite 8 appearances
+13 | f4,numeric,Final Four appearances
+14 | f2,numeric,Championship game appearances
+15 | champ,numeric,Championships won
+16 | top2,numeric,Number of top 2 seeds
+17 | f4_percent,numeric,Probability of making a Final Four
+18 | champ_percent,numeric,Probability of winning a championship
+19 | min_year,numeric,Minimum year
+20 | max_year,numeric,Maximum year
+
+
+--------------------------------------------------------------------------------
+/data/dictionary_torvik_player_game.csv:
+--------------------------------------------------------------------------------
+ 1 | field,data_type,description
+ 2 | date,Date,Date
+ 3 | player,character,Player
+ 4 | exp,character,Class experience
+ 5 | loc,character,Game location
+ 6 | type,character,Game type
+ 7 | team,character,Team
+ 8 | opp,character,Opponent
+ 9 | conf,character,Confernece
+10 | opp_conf,character,Opponent conference
+11 | result,character,Game result
+12 | min,numeric,Minutes played
+13 | pts,numeric,Points scored
+14 | two_m,numeric,2FG made
+15 | two_a,numeric,2FG attempted
+16 | three_m,numeric,3FG made
+17 | three_a,numeric,3FG attempted
+18 | ftm,numeric,FT made
+19 | fta,numeric,FT attempted
+20 | oreb,numeric,Offensive rebounds
+21 | dreb,numeric,Defensive rebounds
+22 | reb,numeric,Rebounds
+23 | ast,numeric,Assists
+24 | tov,numeric,Turnovers
+25 | ast_tov,numeric,Assist to turnover ratio
+26 | stl,numeric,Steals
+27 | blk,numeric,Blocks
+28 | pf,numeric,Fouls
+29 | ortg,numeric,Offensive rating
+30 | usg,numeric,Usage rating
+31 | fg_pct,numeric,FG percentage
+32 | efg,numeric,Effective FG percentage
+33 | ts,numeric,True shooting percentage
+34 | dunk_m,numeric,Dunks made
+35 | dunk_a,numeric,Dunks attempted
+36 | rim_m,numeric,At-rim shots made
+37 | rim_a,numeric,At-rim shots attempted
+38 | mid_m,numeric,Mid-range shots made
+39 | mid_a,numeric,Mid-range shots attempted
+40 | or_pct,numeric,Offensive rebound rate
+41 | dr_pct,numeric,Defensive rebound rate
+42 | ast_pct,numeric,Assist rate
+43 | to_pct,numeric,Turnover rate
+44 | stl_pct,numeric,Steal rate
+45 | blk_pct,numeric,Block rate
+46 | bpm,numeric,Box plus/minus
+47 | obpm,numeric,Offensive box plus/minus
+48 | dbpm,numeric,Defensive box plus/minus
+49 | net,numeric,Net box plus/minus
+50 | poss,numeric,Possessions played
+51 | id,numeric,Player ID
+52 | game_id,character,Game ID
+53 | year,numeric,Year
+
+
+--------------------------------------------------------------------------------
+/data/dictionary_torvik_player_season.csv:
+--------------------------------------------------------------------------------
+ 1 | field,data_type,description
+ 2 | player,character,Player
+ 3 | pos,character,Position (estimated)
+ 4 | exp,character,Class experience
+ 5 | num,numeric,Number
+ 6 | hgt,character,Height
+ 7 | inches,numeric,Height in inches
+ 8 | team,character,Team
+ 9 | conf,character,Conference
+10 | g,numeric,Games played
+11 | min,numeric,Minutes rate
+12 | mpg,numeric,Minutes per game
+13 | ppg,numeric,Points per game
+14 | oreb,numeric,Offensive rebounds per game
+15 | dreb,numeric,Defensive rebounds per game
+16 | rpg,numeric,Rebounds per game
+17 | apg,numeric,Assists per game
+18 | tov,numeric,Turnovers per game
+19 | ast_to,numeric,Assist to turnover ratio
+20 | spg,numeric,Steals per game
+21 | bpg,numeric,Blocks per game
+22 | usg,numeric,Usage rate
+23 | ortg,numeric,Offensive rating
+24 | efg,numeric,Effective field goal percentage
+25 | ts,numeric,True shooting percentage
+26 | year,numeric,Year
+27 | id,numeric,Player ID
+28 | fgm,numeric,FGs made
+29 | ftm,numeric,FTs made
+30 | fta,numeric,FTs attempted
+31 | ft_pct,numeric,FT percentage
+32 | two_m,numeric,2FG made
+33 | two_a,numeric,2FG attempted
+34 | two_pct,numeric,2FG percentage
+35 | three_m,numeric,3FG made
+36 | three_a,numeric,3FG attempted
+37 | three_pct,numeric,3FG percentage
+38 | dunk_m,numeric,Dunks made
+39 | dunk_a,numeric,Dunks attempted
+40 | dunk_pct,numeric,Dunk percentage
+41 | rim_m,numeric,At-rim shots made
+42 | rim_a,numeric,At-rim shots attempted
+43 | rim_pct,numeric,At-rim shots percentage
+44 | mid_m,numeric,Mid-range shots made
+45 | mid_a,numeric,Mid-range shots attempted
+46 | mid_pct,numeric,Mid-range percentage
+47 | porpag,numeric,Points above replacement player at that usage
+48 | dporpag,numeric,Defensive PORPAG
+49 | adj_oe,numeric,Adjusted offensive rating
+50 | drtg,numeric,Defensive rating
+51 | adj_de,numeric,Adjusted defensive rating
+52 | stops,numeric,Estimated defensive stops made by player
+53 | obpm,numeric,Offensive box plus/minus
+54 | dbpm,numeric,Defensive box plus/minus
+55 | bpm,numeric,Box plus/minus
+56 | oreb_rate,numeric,Offensive rebound rate
+57 | dreb_rate,numeric,Defensive rebound rate
+58 | ast,numeric,Assist rate
+59 | to,numeric,Turnover rate
+60 | blk,numeric,Block rate
+61 | stl,numeric,Steal rate
+62 | ftr,numeric,Free throw rate
+63 | pfr,numeric,Personal foul rate
+64 | rec,numeric,Recruit composite [0-100]
+65 | pick,numeric,Draft pick
+66 | fga,numeric,FGs attempted
+67 | fg_pct,numeric,FG percentage
+
+
+--------------------------------------------------------------------------------
+/data/dictionary_torvik_ratings.csv:
+--------------------------------------------------------------------------------
+ 1 | field,data_type,description
+ 2 | team,character,Team
+ 3 | conf,character,Conference
+ 4 | barthag,numeric,Barthag rating (prob. of beating average team on neutral court)
+ 5 | barthag_rk,integer,Barthag rank
+ 6 | adj_o,numeric,Adjusted offense (points per 100 possessions)
+ 7 | adj_o_rk,integer,Adjusted offense rank
+ 8 | adj_d,numeric,Adjusted defense (points allowed per 100 possessions)
+ 9 | adj_d_rk,integer,Adjusted defense rank
+10 | adj_t,numeric,Adjusted tempo (possessions per game)
+11 | adj_t_rk,integer,Adjusted tempo rank
+12 | wab,numeric,Wins above/below bubble expectation
+13 | nc_elite_sos,numeric,"Percentage of games an ""elite"" team would be expected to lose in non-con"
+14 | nc_fut_sos,numeric,Non-conference SOS in games not yet played
+15 | nc_cur_sos,numeric,Non-conference SOS in games played
+16 | ov_elite_sos,numeric,"Percenatge of games an ""elite"" team would be expected to lose in all games"
+17 | ov_fut_sos,numeric,Overall SOS in games not yet played
+18 | ov_cur_sos,numeric,Overall SOS in games played
+19 | seed,numeric,NCAA seed
+20 | year,numeric,Year
+
+
+--------------------------------------------------------------------------------
+/data/dictionary_torvik_team_split.csv:
+--------------------------------------------------------------------------------
+ 1 | field,data_type,description
+ 2 | team,character,Team
+ 3 | year,numeric,Year
+ 4 | SPLIT_VARIABLE,character,Will vary. This shows you what you are splitting on.
+ 5 | min,numeric,Game minutes
+ 6 | pos,numeric,Game possessions
+ 7 | fgm,numeric,Field goals made
+ 8 | fga,numeric,Field goals attempted
+ 9 | fg_pct,numeric,Field goal percentage
+10 | tpm,numeric,Three pointers made
+11 | tpa,numeric,Three pointers attempted
+12 | tp_pct,numeric,Three point percentage
+13 | ftm,numeric,Free throws made
+14 | fta,numeric,Free throws attempted
+15 | ft_pct,numeric,Free throw percentage
+16 | oreb,numeric,Offensive rebounds
+17 | dreb,numeric,Defensive rebounds
+18 | reb,numeric,Rebounds
+19 | ast,numeric,Assists
+20 | stl,numeric,Steals
+21 | blk,numeric,Blocks
+22 | to,numeric,Turnovers
+23 | pf,numeric,Fouls
+24 | pts,numeric,Points scored
+25 | opp_fgm,numeric,Opponent field goals made
+26 | opp_fga,numeric,Opponent field goals attempted
+27 | opp_fg_pct,numeric,Opponent field goal percentage
+28 | opp_tpm,numeric,Opponen three pointers made
+29 | opp_tpa,numeric,Opponent three pointers attempted
+30 | opp_tp_pct,numeric,Opponent three point percentage
+31 | opp_ftm,numeric,Opponent free throws made
+32 | opp_fta,numeric,Opponent free throws attempted
+33 | opp_ft_pct,numeric,Opponent free throw percentage
+34 | opp_oreb,numeric,Opponent offensive rebounds
+35 | opp_dreb,numeric,Opponent defensive rebounds
+36 | opp_reb,numeric,Opponent rebounds
+37 | opp_ast,numeric,Opponent assists
+38 | opp_stl,numeric,Opponent steals
+39 | opp_blk,numeric,Opponent blocks
+40 | opp_to,numeric,Opponent turnovers
+41 | opp_pf,numeric,Opponent fouls
+42 | opp_pts,numeric,Opponent points scored
+43 | pts_scored,numeric,Points scored
+44 | pts_allowed,numeric,Points allowed
+45 | adj_o,numeric,Adjusted offensive rating (points scored per 100 possessions)
+46 | adj_d,numeric,Adjusted defensive rating (points allowed per 100 possessions)
+47 | off_ppp,numeric,Points per possession (unadjusted; raw)
+48 | off_efg,numeric,Effective fied goal percentage
+49 | off_to,numeric,Turnover rate
+50 | off_or,numeric,Offensive rebound rate
+51 | off_ftr,numeric,Free throw rate
+52 | def_ppp,numeric,Points allowed per possession (unadjusted; raw)
+53 | def_efg,numeric,Opponent effective field goal percentage
+54 | def_to,numeric,Opponent turnover rate
+55 | def_or,numeric,Opponent offensive rebound rate
+56 | def_ftr,numeric,Opponent free throw rate
+57 | game_score,numeric,Game score
+58 | tempo,numeric,Possessions
+59 | avg_marg,numeric,Average margin
+60 | games,integer,Games played on split
+
+
+--------------------------------------------------------------------------------
+/data/last_sim_dates.rda:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/data/last_sim_dates.rda
+
+
+--------------------------------------------------------------------------------
+/man/.DS_Store:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/man/.DS_Store
+
+
+--------------------------------------------------------------------------------
+/man/cbbdata-package.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbbdata-package.R
+ 3 | \docType{package}
+ 4 | \name{cbbdata-package}
+ 5 | \alias{cbbdata}
+ 6 | \alias{cbbdata-package}
+ 7 | \title{cbbdata: API for College Basketball Data}
+ 8 | \description{
+ 9 | \if{html}{\figure{logo.png}{options: style='float: right' alt='logo' width='120'}}
+10 | 
+11 | Provides direct access to clean and tidy college basketball data using the CBBData API.
+12 | }
+13 | \seealso{
+14 | Useful links:
+15 | \itemize{
+16 |   \item \url{https://cbbdata.aweatherman.com/}
+17 |   \item Report bugs at \url{https://github.com/andreweatherman/cbbdata}
+18 | }
+19 | 
+20 | }
+21 | \author{
+22 | \strong{Maintainer}: Andrew Weatherman \email{andrew@aweatherman.com}
+23 | 
+24 | }
+25 | \keyword{internal}
+26 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_add_net_quad.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_add_net_quad.R
+ 3 | \name{cbd_add_net_quad}
+ 4 | \alias{cbd_add_net_quad}
+ 5 | \title{Add Net Rankings and Quadrants to Data}
+ 6 | \usage{
+ 7 | cbd_add_net_quad(
+ 8 |   df,
+ 9 |   net_team_col = opp,
+10 |   net_col = net,
+11 |   location_col = location,
+12 |   add_net = TRUE
+13 | )
+14 | }
+15 | \arguments{
+16 | \item{df}{Data frame to alter}
+17 | 
+18 | \item{net_team_col}{A column of team names which should be used to match
+19 | against current NET rankings}
+20 | 
+21 | \item{net_col}{The name of your NET column (or the name to call the new NET
+22 | column)}
+23 | 
+24 | \item{location_col}{The name of your game location column}
+25 | 
+26 | \item{add_net}{Should NET rankings first be added to your data? Set to FALSE
+27 | if you already have NET rankings and reference that column name in
+28 | \code{net_col.} Defaults to TRUE.}
+29 | }
+30 | \description{
+31 | A utility function for adding current NET rankings and quadrant boundaries to
+32 | data.
+33 | }
+34 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_all_metrics.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_all_metrics.R
+ 3 | \name{cbd_all_metrics}
+ 4 | \alias{cbd_all_metrics}
+ 5 | \title{Get T-Rank, WAB, KP, BPI, SOR/SOS, and NET in one tibble}
+ 6 | \usage{
+ 7 | cbd_all_metrics(...)
+ 8 | }
+ 9 | \description{
+10 | Get T-Rank, WAB, KP, BPI, SOR/SOS, and NET in one tibble
+11 | }
+12 | \examples{
+13 | \donttest{try(cbd_all_metrics())}
+14 | }
+15 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_ap_rankings.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_ap_rankings.R
+ 3 | \name{cbd_ap_rankings}
+ 4 | \alias{cbd_ap_rankings}
+ 5 | \title{AP Poll History}
+ 6 | \usage{
+ 7 | cbd_ap_rankings(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function. Else, you can filter on  \code{team}, \code{conf}, or \code{year}.}
+12 | }
+13 | \description{
+14 | Pulls AP poll history from 1949-Present
+15 | }
+16 | \examples{
+17 | \donttest{try(cbd_ap_polls(team = "Duke"))}
+18 | }
+19 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_bpi_ratings.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_bpi_ratings.R
+ 3 | \name{cbd_bpi_ratings}
+ 4 | \alias{cbd_bpi_ratings}
+ 5 | \title{BPI Ratings and ESPN Projections}
+ 6 | \usage{
+ 7 | cbd_bpi_ratings(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function. Else, you can filter on  \code{team} or \code{conf}.
+12 | |}
+13 | }
+14 | \description{
+15 | Pulls current BPI ratings and ESPN season and tournament projections.
+16 | }
+17 | \examples{
+18 | \donttest{try(cbd_bpi_ratings(conf = 'ACC'))}
+19 | }
+20 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_create_account.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_create_account.R
+ 3 | \name{cbd_create_account}
+ 4 | \alias{cbd_create_account}
+ 5 | \title{Register for a CBBData Account}
+ 6 | \usage{
+ 7 | cbd_create_account(username, email, password, confirm_password)
+ 8 | }
+ 9 | \arguments{
+10 | \item{username}{Username}
+11 | 
+12 | \item{email}{Email}
+13 | 
+14 | \item{password}{Password}
+15 | 
+16 | \item{confirm_password}{Re-enter password}
+17 | }
+18 | \description{
+19 | Allows a user to create a CBBData API account to retrieve an API key
+20 | }
+21 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_kenpom_authorization.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_kenpom_authorization.R
+ 3 | \name{cbd_kenpom_authorization}
+ 4 | \alias{cbd_kenpom_authorization}
+ 5 | \title{Authorize your account with KenPom}
+ 6 | \usage{
+ 7 | cbd_kenpom_authorization(password)
+ 8 | }
+ 9 | \arguments{
+10 | \item{password}{KenPom password, NOT CBBData password.}
+11 | }
+12 | \description{
+13 | Grants a user access to KenPom endpoints if they have an active KenPom
+14 | account.
+15 | }
+16 | \details{
+17 | Your CBBData account email must match your KenPom email. Pass through your
+18 | KenPom password. You will be asked to reauthorize on your KenPom account
+19 | expiration date.
+20 | }
+21 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_kenpom_ratings.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_kenpom_ratings.R
+ 3 | \name{cbd_kenpom_ratings}
+ 4 | \alias{cbd_kenpom_ratings}
+ 5 | \title{Year-End KenPom Ratings}
+ 6 | \usage{
+ 7 | cbd_kenpom_ratings(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function. Else, you can filter on  \code{team}, \code{conf}, \code{year}, or any
+12 | other data column.
+13 | |}
+14 | }
+15 | \description{
+16 | Pulls year-end KenPom ratings and adjusted efficiencies from 2001-Present.
+17 | }
+18 | \examples{
+19 | \donttest{try(cbd_kenpom_ratings(year = 2023))}
+20 | }
+21 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_kenpom_ratings_archive.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_kenpom_ratings_archive.R
+ 3 | \name{cbd_kenpom_ratings_archive}
+ 4 | \alias{cbd_kenpom_ratings_archive}
+ 5 | \title{Day-to-day KenPom Ratings}
+ 6 | \usage{
+ 7 | cbd_kenpom_ratings_archive(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function. Else, you can filter on  \code{team}, \code{conf}, \code{year}, or any
+12 | other data column.}
+13 | }
+14 | \description{
+15 | Historical KenPom ratings + rankings from 2012-Present.
+16 | }
+17 | \details{
+18 | Requires KenPom authorization. You can authorize with
+19 | \code{cbd_kenpom_authorization}.
+20 | }
+21 | \examples{
+22 | \donttest{try(cbd_kenpom_ratings_archive(year = 2023))}
+23 | }
+24 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_login.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_login.R
+ 3 | \name{cbd_login}
+ 4 | \alias{cbd_login}
+ 5 | \title{Log-In to CBBData API}
+ 6 | \usage{
+ 7 | cbd_login(username = Sys.getenv("CBD_USER"), password = Sys.getenv("CBD_PW"))
+ 8 | }
+ 9 | \arguments{
+10 | \item{username}{Username}
+11 | 
+12 | \item{password}{Password}
+13 | }
+14 | \description{
+15 | Retrieves a user's CBBData API key.
+16 | }
+17 | \details{
+18 | If you are unsure on how to edit your \code{.Renviron} file, pass no arguments
+19 | through the function; it will walk you through the process and create a
+20 | persistent log-in. Else, pass your username and password through the function
+21 | to log-in for the current session only.
+22 | }
+23 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_match_teams.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_match_teams.R
+ 3 | \name{cbd_match_teams}
+ 4 | \alias{cbd_match_teams}
+ 5 | \title{Generate a team matching dictionary}
+ 6 | \usage{
+ 7 | cbd_match_teams()
+ 8 | }
+ 9 | \description{
+10 | A utility function that returns a named vector to be used as a matching
+11 | dictionary.
+12 | }
+13 | \examples{
+14 | \donttest{try(cbd_match_teams()['Duke Blue Devils'])}
+15 | }
+16 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_net_archive.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_net_archive.R
+ 3 | \name{cbd_net_archive}
+ 4 | \alias{cbd_net_archive}
+ 5 | \title{Daily NET Rankings}
+ 6 | \usage{
+ 7 | cbd_net_archive(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function. Else, you can filter on  \code{team}, \code{conf}, or \code{year}.}
+12 | }
+13 | \description{
+14 | Pulls daily NET rankings along with other metrics from the 2023-24 season.
+15 | }
+16 | \examples{
+17 | \donttest{try(cbd_net_archive(team = "Duke"))}
+18 | }
+19 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_teams.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_teams.R
+ 3 | \name{cbd_teams}
+ 4 | \alias{cbd_teams}
+ 5 | \title{CBBData Team Database}
+ 6 | \usage{
+ 7 | cbd_teams(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function.}
+12 | }
+13 | \description{
+14 | Pulls team matching dictionary + logos, colors, and wordmarks.
+15 | }
+16 | \examples{
+17 | \donttest{try(cbd_teams())}
+18 | }
+19 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_conf_factors.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_conf_factors.R
+ 3 | \name{cbd_torvik_conf_factors}
+ 4 | \alias{cbd_torvik_conf_factors}
+ 5 | \title{Four Factor Conference Splits}
+ 6 | \usage{
+ 7 | cbd_torvik_conf_factors(
+ 8 |   year,
+ 9 |   venue = "all",
+10 |   game_type = "all",
+11 |   quad = "all",
+12 |   top = 0,
+13 |   start = NULL,
+14 |   end = NULL
+15 | )
+16 | }
+17 | \arguments{
+18 | \item{year}{Chosen year}
+19 | 
+20 | \item{venue}{Game venue ('all', 'home', 'away', 'neutral', 'road'). Defaults
+21 | to 'all'.}
+22 | 
+23 | \item{game_type}{Game type ('all', 'nc', 'conf', 'reg', 'post', 'ncaa').
+24 | Defaults to 'all'.}
+25 | 
+26 | \item{quad}{Quad. rank of game ('1', '2', '3', '4', 'all') and quads are
+27 | cumulative (games <= quad selection). Defaults to 'all', which is all games
+28 | (all games Q4 or "better"/"lower").}
+29 | 
+30 | \item{top}{Games against Top X opponents. Defaults to 0, which is "all"
+31 | games.}
+32 | 
+33 | \item{start}{Game start date (YYYYMMDD format).}
+34 | 
+35 | \item{end}{Game end date (YYYYMMDD format).}
+36 | }
+37 | \value{
+38 | Returns a tibble with four factor (and other!) data.
+39 | }
+40 | \description{
+41 | Split conference-wide four factor data on a number of variables.
+42 | }
+43 | \examples{
+44 | \donttest{try(cbd_torvik_conf_factors(2023, start = '20230101'))}
+45 | 
+46 | }
+47 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_current_resume.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_current_resume.R
+ 3 | \name{cbd_torvik_current_resume}
+ 4 | \alias{cbd_torvik_current_resume}
+ 5 | \title{Get Current Tournament Resumes}
+ 6 | \usage{
+ 7 | cbd_torvik_current_resume()
+ 8 | }
+ 9 | \value{
+10 | Returns a tibble with the following columns:\tabular{ll}{
+11 |    \strong{Column} \tab \strong{Description} \cr
+12 |    seed \tab NCAA Seed \cr
+13 |    team \tab Team \cr
+14 |    conf \tab Conference \cr
+15 |    barthag \tab Barthag rating (prob. of beating average team on neutral court) \cr
+16 |    t_rank \tab Barthag rank \cr
+17 |    net \tab NCAA Net rank \cr
+18 |    elo \tab ELO rank (Barttorvik) \cr
+19 |    resume \tab Resume rank (Barttorvik) \cr
+20 |    wab_rk \tab Wins Above Bubble raking \cr
+21 |    wab \tab Wins above/below bubble team expectation \cr
+22 |    quad1 \tab Quad 1 record (current) \cr
+23 |    quad2 \tab Quad 2 record (current) \cr
+24 |    quad3 \tab Quad 3 record (current) \cr
+25 |    quad4 \tab Quad 4 record (current) \cr
+26 |    adj_o \tab Adjusted offense (points per 100 possessions) \cr
+27 |    adj_o_rk \tab Adjusted offense rank \cr
+28 |    adj_d \tab Adjusted defense (points allowed per 100 possessions) \cr
+29 |    adj_d_rk \tab Adjusted defense rank \cr
+30 |    adj_t \tab Adjusted tempo (possessions per game) \cr
+31 |    adj_t_rk \tab Adjusted tempo rank \cr
+32 | }
+33 | }
+34 | \description{
+35 | Returns a tibble with current NCAA Tournament resume data
+36 | }
+37 | \examples{
+38 | \donttest{try(cbd_torvik_current_resume())}
+39 | 
+40 | }
+41 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_game_box.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_game_box.R
+ 3 | \name{cbd_torvik_game_box}
+ 4 | \alias{cbd_torvik_game_box}
+ 5 | \title{Barttorvik Game Box Stats}
+ 6 | \usage{
+ 7 | cbd_torvik_game_box(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function. Else, you can filter on  \code{year}, \code{team}, \code{date}, \code{conf},
+12 | or any other data column.}
+13 | }
+14 | \description{
+15 | Pulls final game box stats from 2008-Present.
+16 | }
+17 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_game_factors.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_game_factors.R
+ 3 | \name{cbd_torvik_game_factors}
+ 4 | \alias{cbd_torvik_game_factors}
+ 5 | \title{Barttorvik Game Four Factors}
+ 6 | \usage{
+ 7 | cbd_torvik_game_factors(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function. Else, you can filter on  \code{year}, \code{team}, \code{date}, \code{conf},
+12 | or any other data column.}
+13 | }
+14 | \description{
+15 | Pulls final game four factors stats from 2008-Present.
+16 | }
+17 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_game_prediction.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_game_prediction.R
+ 3 | \name{cbd_torvik_game_prediction}
+ 4 | \alias{cbd_torvik_game_prediction}
+ 5 | \title{T-Rank Game Predictions}
+ 6 | \usage{
+ 7 | cbd_torvik_game_prediction(team, opp, date = NULL, location = "H")
+ 8 | }
+ 9 | \arguments{
+10 | \item{team}{Team 1 in matchup (primary team)}
+11 | 
+12 | \item{opp}{Team 2 in matchup (opponent)}
+13 | 
+14 | \item{date}{Date of game and must be a consecutive string in YYYYMMDD format
+15 | (defaults to current day)}
+16 | 
+17 | \item{location}{Location of game relative to \code{team} ('H', 'A', or 'N'),
+18 | defaults to 'H' (home)}
+19 | }
+20 | \value{
+21 | Returns a tibble with game predictions.
+22 | }
+23 | \description{
+24 | Returns projected tempo, points per possesssion, total points scored,
+25 | and win percentage for any matchup at any location back to the 2014-15
+26 | season using Barttorvik's formulas and data.
+27 | }
+28 | \examples{
+29 | \donttest{try(cbd_torvik_game_prediction('Duke', 'Charlotte', '20221110'))}
+30 | 
+31 | }
+32 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_game_stats.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_game_stats.R
+ 3 | \name{cbd_torvik_game_stats}
+ 4 | \alias{cbd_torvik_game_stats}
+ 5 | \title{Barttorvik Full Game Stats}
+ 6 | \usage{
+ 7 | cbd_torvik_game_stats(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function. Else, you can filter on  \code{year}, \code{team}, \code{date}, \code{conf},
+12 | or any other data column.}
+13 | }
+14 | \description{
+15 | Barttorvik Full Game Stats
+16 | }
+17 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_ncaa_results.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_ncaa_results.R
+ 3 | \name{cbd_torvik_ncaa_results}
+ 4 | \alias{cbd_torvik_ncaa_results}
+ 5 | \title{Get NCAA Tournament Results}
+ 6 | \usage{
+ 7 | cbd_torvik_ncaa_results(min_year, max_year, type = "team")
+ 8 | }
+ 9 | \arguments{
+10 | \item{min_year}{Minimum year to pull (YYYY)}
+11 | 
+12 | \item{max_year}{Maximum year to pull (YYYY).}
+13 | 
+14 | \item{type}{Data split value, defaults to team ('team', 'coach', 'conf',
+15 | 'seed').}
+16 | }
+17 | \value{
+18 | Returns a tibble of adjusted and raw tournament results.
+19 | }
+20 | \description{
+21 | Returns a tibble with raw and adjusted NCAA tournament results by team,
+22 | coach, conference, or seed. Data runs from 2000-present.
+23 | }
+24 | \details{
+25 | \itemize{\item PASE is the number of wins above or below seed expecation.
+26 | \item PAKE is the number of wins above or below KenPom expectation.}
+27 | }
+28 | \examples{
+29 | \donttest{try(cbd_torvik_ncaa_results(min_year=2010, max_year=2015, type='conf'))}
+30 | 
+31 | }
+32 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_ncaa_sheets.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_ncaa_sheets.R
+ 3 | \name{cbd_torvik_ncaa_sheets}
+ 4 | \alias{cbd_torvik_ncaa_sheets}
+ 5 | \title{Get Committee Tournament Sheets}
+ 6 | \usage{
+ 7 | cbd_torvik_ncaa_sheets(year)
+ 8 | }
+ 9 | \arguments{
+10 | \item{year}{Defaults to current season (YYYY).}
+11 | }
+12 | \value{
+13 | Returns a tibble with 16 columns:
+14 | \describe{
+15 | \item{\code{team}}{character.}
+16 | \item{\code{seed}}{double.}
+17 | \item{\code{net}}{double. NCAA Net Ranking.}
+18 | \item{\code{kpi_resume}}{double. KPI by Kevin Pauga. A resume metric.}
+19 | \item{\code{sor_resume}}{double. Strength of record. A resume metric.}
+20 | \item{\code{avg_resume}}{double. Average of resume rankings (NET, KPI, and
+21 | SOR).}
+22 | \item{\code{bpi_quality}}{double. BPI by ESPN. A quality metric.}
+23 | \item{\code{kp_quality}}{double. KenPom ranking. A quality metric.}
+24 | \item{\code{sag_quality}}{double. Sagarin ranking. A quality metrc.}
+25 | \item{\code{avg_quality}}{double. Average of quality rankings (BPI, KP, and
+26 | Sag).}
+27 | \item{\code{q1a}}{character. Q1-A record.}
+28 | \item{\code{q1}}{character. Q1 record. Home games vs. 1-30, neutral games
+29 | vs. 1-50 teams, road games vs. 1-75 (NET rankings)}
+30 | \item{\code{q2}}{character. Q2 record. Home games vs. 31-75, neutral games
+31 | vs. 51-100, road games vs. 76-135 (NET rankings)}
+32 | \item{\code{q1_2}}{character. Combined Q1 + Q2 record.}
+33 | \item{\code{q3}}{character. Q3 record. Home games vs. 76-160, neutral games
+34 | vs. 101-200, road games vs. 136-240 (NET rankings)}
+35 | \item{\code{q4}}{character. Q4 record. Home games vs. 161-351, neutral
+36 | games vs. 201-351, road games vs. 241-351 (NET rankings)}
+37 | }
+38 | }
+39 | \description{
+40 | Returns a tibble with similar quality and resume metrics used by the NCAA
+41 | seeding committee. Data runs from 2019-present.
+42 | }
+43 | \examples{
+44 | \donttest{try(cbd_torvik_ncaa_sheets(year=2019))}
+45 | 
+46 | }
+47 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_player_game.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_player_game.R
+ 3 | \name{cbd_torvik_player_game}
+ 4 | \alias{cbd_torvik_player_game}
+ 5 | \title{Barttorvik Player Game Logs}
+ 6 | \usage{
+ 7 | cbd_torvik_player_game(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function. Else, you can filter on  \code{year}, \code{team}, \code{player},or any
+12 | other data column.}
+13 | }
+14 | \description{
+15 | Pulls final player game logs from 2008-Present.
+16 | }
+17 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_player_season.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_player_season.R
+ 3 | \name{cbd_torvik_player_season}
+ 4 | \alias{cbd_torvik_player_season}
+ 5 | \title{Barttorvik Player Season Averages}
+ 6 | \usage{
+ 7 | cbd_torvik_player_season(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function. Else, you can filter on  \code{year}, \code{team}, \code{player},or any
+12 | other data column.}
+13 | }
+14 | \description{
+15 | Pulls final player season averages from 2008-Present.
+16 | }
+17 | \examples{
+18 | \donttest{try(cbd_torvik_player_season(year = 2023, team = 'Duke'))}
+19 | }
+20 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_player_split.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_player_split.R
+ 3 | \name{cbd_torvik_player_split}
+ 4 | \alias{cbd_torvik_player_split}
+ 5 | \title{Barttorvik Player Stat Splits}
+ 6 | \usage{
+ 7 | cbd_torvik_player_split(split, ...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{split}{The data will default to splitting on game result. If you want
+11 | to split on a different level, you must specify. You can split on
+12 | \code{location}, \code{game_type}, \code{month}, or \code{game_result} (default).}
+13 | 
+14 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+15 | to the function. Else, you can filter on  \code{year}, \code{team}, \code{player}, or any
+16 | other data column.}
+17 | }
+18 | \description{
+19 | Pulls final player season averages by split from 2008-Present.
+20 | }
+21 | \examples{
+22 | \donttest{try(cbd_torvik_player_split(year = 2023, team = 'Duke', split = 'game_result'))}
+23 | 
+24 | }
+25 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_ratings.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_ratings.R
+ 3 | \name{cbd_torvik_ratings}
+ 4 | \alias{cbd_torvik_ratings}
+ 5 | \title{Year-End T-Rank Ratings}
+ 6 | \usage{
+ 7 | cbd_torvik_ratings(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function. Else, you can filter on  \code{team}, \code{conf}, or \code{year}.}
+12 | }
+13 | \description{
+14 | Pulls year-end T-Rank ratings and adjusted efficiencies from 2008-Present.
+15 | }
+16 | \examples{
+17 | \donttest{try(cbd_torvik_ratings(year = 2023))}
+18 | }
+19 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_ratings_archive.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_ratings_archive.R
+ 3 | \name{cbd_torvik_ratings_archive}
+ 4 | \alias{cbd_torvik_ratings_archive}
+ 5 | \title{Day-to-day T-Rank Ratings}
+ 6 | \usage{
+ 7 | cbd_torvik_ratings_archive(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function. Else, you can filter on  \code{team}, \code{conf}, \code{year}, or any
+12 | other data column.}
+13 | }
+14 | \description{
+15 | Historical T-Rank ratings + rankings from 2015-Present.
+16 | }
+17 | \examples{
+18 | \donttest{try(cbd_torvik_ratings_archive(year = 2023, conf = 'ACC'))}
+19 | }
+20 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_resume_database.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_resume_database.R
+ 3 | \name{cbd_torvik_resume_database}
+ 4 | \alias{cbd_torvik_resume_database}
+ 5 | \title{Get Selection Sunday Resumes}
+ 6 | \usage{
+ 7 | cbd_torvik_resume_database(
+ 8 |   n = 500,
+ 9 |   min_year = 2008,
+10 |   max_year = 2024,
+11 |   min_net = NULL,
+12 |   max_net = NULL,
+13 |   conf_group = NULL
+14 | )
+15 | }
+16 | \arguments{
+17 | \item{n}{Number of teams to return (defaults to 500).}
+18 | 
+19 | \item{min_year}{Minimum year to pull (YYYY).}
+20 | 
+21 | \item{max_year}{Maximum year to pull (YYYY).}
+22 | 
+23 | \item{min_net}{Minimum NET to filter.}
+24 | 
+25 | \item{max_net}{Maximum NET to filter.}
+26 | 
+27 | \item{conf_group}{Filter by conference or conference groups (accepts any
+28 | conference abbreviation, 'NCAA', 'Himajor', or 'mid').}
+29 | }
+30 | \value{
+31 | Returns a tibble with resume-based metrics.
+32 | }
+33 | \description{
+34 | Returns a tibble with various resume-based metrics through Selection Sunday.
+35 | Data runs from 2008-present.
+36 | }
+37 | \examples{
+38 | \donttest{try(cbd_torvik_resume_database(min_net = 1, max_net = 5))}
+39 | 
+40 | }
+41 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_season_prediction.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_season_prediction.R
+ 3 | \name{cbd_torvik_season_prediction}
+ 4 | \alias{cbd_torvik_season_prediction}
+ 5 | \title{T-Rank Season Predictions}
+ 6 | \usage{
+ 7 | cbd_torvik_season_prediction(
+ 8 |   team,
+ 9 |   year,
+10 |   date = NULL,
+11 |   include_postseason = FALSE
+12 | )
+13 | }
+14 | \arguments{
+15 | \item{team}{Team to predict with.}
+16 | 
+17 | \item{year}{Year to run prediction on.}
+18 | 
+19 | \item{date}{Date of game and must be a consecutive string in YYYYMMDD format
+20 | (defaults to current day).}
+21 | 
+22 | \item{include_postseason}{A boolean representing whether conference
+23 | tournament and other postseason games should be included in the simulation
+24 | (defaults to FALSE).}
+25 | }
+26 | \value{
+27 | Returns a tibble with game predictions.
+28 | }
+29 | \description{
+30 | Returns projected tempo, points per possesssion, total points scored,
+31 | and win percentage for any team schedyle at any location back to the 2014-15
+32 | season using Barttorvik's formulas and data.
+33 | }
+34 | \examples{
+35 | \donttest{try(cbd_torvik_season_prediction('Duke', 2023, '20230101'))}
+36 | 
+37 | }
+38 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_season_schedule.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_season_schedule.R
+ 3 | \name{cbd_torvik_season_schedule}
+ 4 | \alias{cbd_torvik_season_schedule}
+ 5 | \title{Barttorvik Season Schedules}
+ 6 | \usage{
+ 7 | cbd_torvik_season_schedule(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function.}
+12 | }
+13 | \description{
+14 | Pulls season schedules from Barttorvik
+15 | }
+16 | \examples{
+17 | \donttest{try(cbd_torvik_season_schedule(year = 2023))}
+18 | 
+19 | }
+20 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_season_simulation.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_season_simulation.R
+ 3 | \name{cbd_torvik_season_simulation}
+ 4 | \alias{cbd_torvik_season_simulation}
+ 5 | \title{T-Rank Season Simulation}
+ 6 | \usage{
+ 7 | cbd_torvik_season_simulation(
+ 8 |   team,
+ 9 |   year,
+10 |   simulations = 10000,
+11 |   date = NULL,
+12 |   include_postseason = FALSE
+13 | )
+14 | }
+15 | \arguments{
+16 | \item{team}{Team to predict with.}
+17 | 
+18 | \item{year}{Year to run prediction on.}
+19 | 
+20 | \item{simulations}{An integer representing how many sims. to run (defaults to
+21 | 10,000).}
+22 | 
+23 | \item{date}{Date of game and must be a consecutive string in YYYYMMDD format
+24 | (defaults to current day).}
+25 | 
+26 | \item{include_postseason}{A boolean representing whether conference
+27 | tournament and other postseason games should be included in the simulation
+28 | (defaults to FALSE).}
+29 | }
+30 | \value{
+31 | Returns a tibble with simulation results.
+32 | }
+33 | \description{
+34 | Run a simulation to determine how many games a team is projected to win using
+35 | their schedule at any given date in the season.
+36 | }
+37 | \examples{
+38 | \donttest{try(cbd_torvik_season_simulation('Duke', 2023, date = '20230101'))}
+39 | 
+40 | }
+41 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_similar_resumes.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_similar_resumes.R
+ 3 | \name{cbd_torvik_similar_resumes}
+ 4 | \alias{cbd_torvik_similar_resumes}
+ 5 | \title{Similar Team Resumes}
+ 6 | \usage{
+ 7 | cbd_torvik_similar_resumes(
+ 8 |   team,
+ 9 |   year,
+10 |   conf_limit = "All",
+11 |   at_large_only = FALSE,
+12 |   current_resume = FALSE,
+13 |   net_weight = 1,
+14 |   resume_weight = 1,
+15 |   wab_weight = 1,
+16 |   elo_weight = 1,
+17 |   power_weight = 1
+18 | )
+19 | }
+20 | \arguments{
+21 | \item{team}{Chosen team}
+22 | 
+23 | \item{year}{Chosen year}
+24 | 
+25 | \item{at_large_only}{Boolean to filter on at-large teams only (defaults to
+26 | FALSE).}
+27 | 
+28 | \item{current_resume}{Boolean to filter on whether to use projected resume or
+29 | current resume (defaults to projected resume; FALSE).}
+30 | 
+31 | \item{net_weight}{Weight to assign NET ranking (defaults to 1).}
+32 | 
+33 | \item{resume_weight}{Weight to assign resume (defaults to 1).}
+34 | 
+35 | \item{wab_weight}{Weight to assign 'Wins Above Bubble' (WAB) (defaults to 1).}
+36 | 
+37 | \item{elo_weight}{Weight to assign ELO (defaults to 1).}
+38 | 
+39 | \item{power_weight}{Weight to assign power rating (defaults to 1).}
+40 | 
+41 | \item{conf_group}{Filter by conference or conference groups (accepts any
+42 | conference abbreviation, 'NCAA', 'Himajor', or 'mid').}
+43 | }
+44 | \value{
+45 | Returns a tibble with pre-tournament resumes
+46 | }
+47 | \description{
+48 | Find which teams share similar pre-tournament resumes (2008-present).
+49 | }
+50 | \examples{
+51 | \donttest{try(cbd_torvik_similar_resumes('Duke', 2023))}
+52 | 
+53 | }
+54 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_team_factors.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_team_factors.R
+ 3 | \name{cbd_torvik_team_factors}
+ 4 | \alias{cbd_torvik_team_factors}
+ 5 | \title{Four Factor Team Splits}
+ 6 | \usage{
+ 7 | cbd_torvik_team_factors(
+ 8 |   year = NULL,
+ 9 |   venue = "all",
+10 |   game_type = "all",
+11 |   quad = "4",
+12 |   top = 0,
+13 |   start = NULL,
+14 |   end = NULL,
+15 |   no_bias = FALSE
+16 | )
+17 | }
+18 | \arguments{
+19 | \item{year}{Chosen year}
+20 | 
+21 | \item{venue}{Game venue ('all', 'home', 'away', 'neutral', 'road'). Defaults
+22 | to 'all'.}
+23 | 
+24 | \item{game_type}{Game type ('all', 'nc', 'conf', 'reg', 'post', 'ncaa').
+25 | Defaults to 'all'.}
+26 | 
+27 | \item{quad}{Quad. rank of game ('1', '2', '3', '4', 'all') and quads are
+28 | cumulative (games <= quad selection). Defaults to 'all', which is all games
+29 | (all games Q4 or "better"/"lower").}
+30 | 
+31 | \item{top}{Games against Top X opponents. Defaults to 0, which is "all"
+32 | games.}
+33 | 
+34 | \item{start}{Game start date (YYYYMMDD format).}
+35 | 
+36 | \item{end}{Game end date (YYYYMMDD format).}
+37 | 
+38 | \item{no_bias}{Logical. \code{TRUE} will display T-Rank ratings with no preseason
+39 | bias/weight.}
+40 | }
+41 | \value{
+42 | Returns a tibble with four factor (and other!) data.
+43 | }
+44 | \description{
+45 | Split team-wide four factor data on a number of variables.
+46 | }
+47 | \examples{
+48 | \donttest{try(cbd_torvik_team_factors(2023, start = '20230101'))}
+49 | 
+50 | }
+51 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_team_history.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_team_history.R
+ 3 | \name{cbd_torvik_team_history}
+ 4 | \alias{cbd_torvik_team_history}
+ 5 | \title{Four Factor Team Histories}
+ 6 | \usage{
+ 7 | cbd_torvik_team_history(team)
+ 8 | }
+ 9 | \arguments{
+10 | \item{team}{team}
+11 | }
+12 | \value{
+13 | Returns a tibble with four factor history.
+14 | }
+15 | \description{
+16 | Returns a tibble with four factor team his
+17 | }
+18 | \examples{
+19 | \donttest{try(cbd_torvik_team_history(team = 'Duke'))}
+20 | 
+21 | }
+22 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_team_schedule.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_team_schedule.R
+ 3 | \name{cbd_torvik_team_schedule}
+ 4 | \alias{cbd_torvik_team_schedule}
+ 5 | \title{Barttorvik Team Season Schedules}
+ 6 | \usage{
+ 7 | cbd_torvik_team_schedule(...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+11 | to the function.}
+12 | }
+13 | \description{
+14 | Pulls season schedules from Barttorvik
+15 | }
+16 | \examples{
+17 | \donttest{try(cbd_torvik_team_schedule(team = 'Duke', year = 2023))}
+18 | 
+19 | }
+20 | 
+
+
+--------------------------------------------------------------------------------
+/man/cbd_torvik_team_split.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/cbd_torvik_team_split.R
+ 3 | \name{cbd_torvik_team_split}
+ 4 | \alias{cbd_torvik_team_split}
+ 5 | \title{Barttorvik Team Stat Splits}
+ 6 | \usage{
+ 7 | cbd_torvik_team_split(split, ...)
+ 8 | }
+ 9 | \arguments{
+10 | \item{split}{The data will default to splitting on game result. If you want
+11 | to split on a different level, you must specify. You can split on
+12 | \code{location}, \code{game_type}, \code{month}, or \code{game_result}.}
+13 | 
+14 | \item{...}{OPTIONAL. To load the complete data set, pass no arguments through
+15 | to the function. Else, you can filter on  \code{year}, \code{team}, \code{conf}, or any
+16 | other data column.}
+17 | }
+18 | \description{
+19 | Pulls final team season averages by split from 2008-Present.
+20 | }
+21 | \examples{
+22 | \donttest{try(cbd_torvik_team_split(year = 2023, split = 'month'))}
+23 | 
+24 | }
+25 | 
+
+
+--------------------------------------------------------------------------------
+/man/figures/README-unnamed-chunk-5-1.png:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/man/figures/README-unnamed-chunk-5-1.png
+
+
+--------------------------------------------------------------------------------
+/man/figures/README-unnamed-chunk-6-1.png:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/man/figures/README-unnamed-chunk-6-1.png
+
+
+--------------------------------------------------------------------------------
+/man/figures/gt_theme.png:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/man/figures/gt_theme.png
+
+
+--------------------------------------------------------------------------------
+/man/figures/logo.png:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/man/figures/logo.png
+
+
+--------------------------------------------------------------------------------
+/man/figures/with_logos.png:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/man/figures/with_logos.png
+
+
+--------------------------------------------------------------------------------
+/man/pipe.Rd:
+--------------------------------------------------------------------------------
+ 1 | % Generated by roxygen2: do not edit by hand
+ 2 | % Please edit documentation in R/utils-pipe.R
+ 3 | \name{\%>\%}
+ 4 | \alias{\%>\%}
+ 5 | \title{Pipe operator}
+ 6 | \usage{
+ 7 | lhs \%>\% rhs
+ 8 | }
+ 9 | \arguments{
+10 | \item{lhs}{A value or the magrittr placeholder.}
+11 | 
+12 | \item{rhs}{A function call using the magrittr semantics.}
+13 | }
+14 | \value{
+15 | The result of calling \code{rhs(lhs)}.
+16 | }
+17 | \description{
+18 | See \code{magrittr::\link[magrittr:pipe]{\%>\%}} for details.
+19 | }
+20 | \keyword{internal}
+21 | 
+
+
+--------------------------------------------------------------------------------
+/pkgdown/favicon/apple-touch-icon-120x120.png:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/pkgdown/favicon/apple-touch-icon-120x120.png
+
+
+--------------------------------------------------------------------------------
+/pkgdown/favicon/apple-touch-icon-152x152.png:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/pkgdown/favicon/apple-touch-icon-152x152.png
+
+
+--------------------------------------------------------------------------------
+/pkgdown/favicon/apple-touch-icon-180x180.png:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/pkgdown/favicon/apple-touch-icon-180x180.png
+
+
+--------------------------------------------------------------------------------
+/pkgdown/favicon/apple-touch-icon-60x60.png:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/pkgdown/favicon/apple-touch-icon-60x60.png
+
+
+--------------------------------------------------------------------------------
+/pkgdown/favicon/apple-touch-icon-76x76.png:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/pkgdown/favicon/apple-touch-icon-76x76.png
+
+
+--------------------------------------------------------------------------------
+/pkgdown/favicon/apple-touch-icon.png:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/pkgdown/favicon/apple-touch-icon.png
+
+
+--------------------------------------------------------------------------------
+/pkgdown/favicon/favicon-16x16.png:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/pkgdown/favicon/favicon-16x16.png
+
+
+--------------------------------------------------------------------------------
+/pkgdown/favicon/favicon-32x32.png:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/pkgdown/favicon/favicon-32x32.png
+
+
+--------------------------------------------------------------------------------
+/pkgdown/favicon/favicon.ico:
+--------------------------------------------------------------------------------
+https://raw.githubusercontent.com/andreweatherman/cbbdata/c67ab6a3c5f63c7a0226d1af31e0631078339372/pkgdown/favicon/favicon.ico
+
+
+--------------------------------------------------------------------------------
+/vignettes/.gitignore:
+--------------------------------------------------------------------------------
+1 | *.html
+2 | *.R
+3 | 
+
+
+--------------------------------------------------------------------------------
+/vignettes/articles/release.Rmd:
+--------------------------------------------------------------------------------
+ 1 | ---
+ 2 | title: "Introducing The CBBData API"
+ 3 | ---
+ 4 | 
+ 5 | ```{r, include = FALSE}
+ 6 | knitr::opts_chunk$set(
+ 7 |   collapse = TRUE,
+ 8 |   comment = "#>"
+ 9 | )
+10 | ```
+11 | 
+12 | ```{r setup, echo=FALSE, eval=FALSE}
+13 | library(cbbdata)
+14 | ```
+15 | 
+16 | ## Hi, I'm Andrew!
+17 | 
+18 | Hello there! I’m Andrew Weatherman, an avid open-source R developer and a die-hard college basketball enthusiast. My journey with R began during COVID, and I am entirely self-taught. In 2022, I ventured into the realm of "real coding" and developed the [`toRvik` package](https://www.torvik.dev/), a tool for accessing college basketball data. It was my first major project and, despite its success, presented a fair share of challenges in maintenance.
+19 | 
+20 | In May 2023, I embarked on a new project: `cbbdata`. This Flask-based API is designed to deliver comprehensive, up-to-date college basketball statistics faster and more efficiently than its predecessor, `toRvik`. `cbbdata` has been a significant undertaking, and I'm excited to finally share it with the community.
+21 | 
+22 | A bit more about me for those joining from Twitter: I graduated from Duke University in 2023. During my time there, I was a student manager for the men's basketball program, coinciding with Coach K's final run and Jon Scheyer's first season.
+23 | 
+24 | ## What is cbbdata?
+25 | 
+26 | `cbbdata` is an R package designed for anyone passionate about college basketball statistics. It simplifies the process of accessing and analyzing a wealth of college basketball data, making it more efficient and user-friendly than ever before.
+27 | 
+28 | ## Key Features of cbbdata
+29 | 
+30 | `cbbdata` ships with 26 functions, and there is a lot to love about this package. Here are some brief highlights:
+31 | 
+32 | - **Comprehensive Game-by-Game Logs:** Access detailed box scores and advanced metrics for players and teams dating back to 2008 (`cbd_torvik_player_game()` and `cbd_torvik_game_box()`/ `cbd_torvik_factors()`). You can further find per-game player and team splits on month, location, result, and game type factors (`cbd_torvik_player()`/`cbd_torvik_team_split()`).
+33 | 
+34 | - **Daily Updated NET Rankings:** Find the latest NET rankings every morning (`cbd_torvik_current_resume()`).
+35 | 
+36 | - **Game Predictions with Barttorvik:** Simulate any matchup, real or otherwise, using our game prediction feature, powered by Barttorvik (`cbd_torvik_game_prediction()`). It’s perfect for pre-game analyses and hypothetical scenario discussions.
+37 | 
+38 | - **Plot team logos with [`gt`](gt.rstudio.com):** Okay, sure, this one isn't data-focused, but it's perhaps my favorite function. Rebuild your `team` column with a logo and team name and render in a `gt` table. Gone are the days of awkwardly having separate columns for your logo and team name (`cbd_gt_logos()`). [Just like here!](https://x.com/andreweatherman/status/1730678741846704451?s=20)
+39 | 
+40 | ## Why cbbdata?
+41 | 
+42 | `cbbdata` is designed with the end-user in mind. It's built from the ground up to be more powerful, yet as intuitive as `toRvik`. The package aims to address some of the limitations of `toRvik` while introducing new features and capabilities. Importantly, say goodbye to loops! With `cbbdata`, you can access full data files by passing no arguments to functions. Otherwise, you can filter by year, team, conference, etc.
+43 | 
+44 | ## A Note on Documentation
+45 | 
+46 | I am aware that the documentation is still a work in progress. As a developer passionate about this project, I wanted to release `cbbdata` to the community as soon as possible. Continuous improvements and updates to the documentation will be made.
+47 | 
+48 | This release marks just the beginning. I am committed to regular updates and improvements to `cbbdata`, based on community feedback and evolving needs.
+49 | 
+50 | ## Get Started with cbbdata
+51 | 
+52 | `cbbdata` is now available for use! Start by signing up for a free API key, and you’ll be on your way to exploring the depths of college basketball statistics.
+53 | 
+54 | ### Install
+55 | 
+56 | ```{r, eval = FALSE}
+57 | # install.packages("devtools")
+58 | devtools::install_github("andreweatherman/cbbdata")
+59 | ```
+60 | 
+61 | ### Registering
+62 | 
+63 | ```{r, eval=FALSE}
+64 | cbbdata::cbd_create_account(username, email, password, confirm_password)
+65 | ```
+66 | 
+67 | 
+68 | ## Your Feedback Matters
+69 | 
+70 | As with `toRvik`, your feedback is invaluable in shaping `cbbdata`. I encourage you to share your experiences, suggestions, and questions. You can find me on [Twitter](https://twitter.com/andreweatherman).
+71 | 
+72 | 
+
+
+--------------------------------------------------------------------------------

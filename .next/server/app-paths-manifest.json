@@ -1,0 +1,7 @@
+{
+  "/api/analyze/player/route": "app/api/analyze/player/route.js",
+  "/(players)/players/[id]/page": "app/(players)/players/[id]/page.js",
+  "/page": "app/page.js",
+  "/(players)/players/page": "app/(players)/players/page.js",
+  "/(admin)/admin/ingest/page": "app/(admin)/admin/ingest/page.js"
+}
