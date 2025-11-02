@@ -12,3 +12,4 @@ yarn-error.log*
 # Local DBs
 prisma/*.db*
 prisma/*.db-journal
+.env*
