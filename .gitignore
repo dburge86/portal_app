@@ -1,28 +1,14 @@
-# deps & package managers
+# Dependencies
 node_modules/
-.pnpm-store/
 
-# next.js build artifacts
-.next/
-.next-cache/
-out/
+# OS/IDE
+.DS_Store
 
-# logs
+# Logs
 pnpm-debug.log*
 npm-debug.log*
 yarn-error.log*
 
-# env (keep example only)
-.env*
-!.env.example
-
-# OS junk
-.DS_Store
-
-# local Prisma SQLite files
+# Local DBs
 prisma/*.db*
 prisma/*.db-journal
-
-# builds
-dist/
-build/
